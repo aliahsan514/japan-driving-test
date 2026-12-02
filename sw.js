@@ -1,4 +1,4 @@
-const CACHE_NAME = "jp-drive-exam-v1";
+const CACHE_NAME = "jp-drive-exam-v2";
 const ASSETS = [
   "/japan-driving-test/",
   "/japan-driving-test/index.html",

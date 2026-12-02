@@ -578,7 +578,7 @@
           <button type="button" id="tabKarimen" class="stage-btn active-karimen" onclick="switchStage('karimen')">
             <span class="stage-tag tag-karimen">Stage 1 • Karimen (仮免許)</span>
             <div class="stage-name">Learner's Permit Exams</div>
-            <div class="stage-meta">50 True/False Qs (2 pts each = 100 pts) • 30 Min + Textbook Review</div>
+            <div class="stage-meta">50 True/False Qs (2 pts each = 100 pts) • 30 Min + Comprehensive Review</div>
           </button>
 
           <button type="button" id="tabHonmen" class="stage-btn" onclick="switchStage('honmen')">
@@ -628,9 +628,9 @@
         </div>
         <div class="test-card" onclick="startExam('karimen', 6)" style="border-color: rgba(245, 158, 11, 0.45);">
           <div>
-            <span class="test-badge special">Stage 1 Textbook</span>
-            <h3 class="test-title">Stage 1 Textbook Review (79 Qs)</h3>
-            <p class="test-desc">79 Questions • 45 Minutes. Official lesson-by-lesson review questions covering Lessons 1 through 14.</p>
+            <span class="test-badge special">Comprehensive Review</span>
+            <h3 class="test-title">Comprehensive Review Review (79 Qs)</h3>
+            <p class="test-desc">79 Questions • 45 Minutes. Comprehensive topic-by-topic review covering core traffic rules and road safety.</p>
           </div>
         </div>
       </div>
@@ -698,7 +698,7 @@
 
       <div id="bottomSubmitArea" style="text-align: center; margin: 28px 0;">
         <button type="button" onclick="submitExam(true)" class="btn btn-success" style="padding: 12px 32px; font-size: 1rem; border-radius: 10px;">
-          Submit & Calculate Official Score
+          Submit & Calculate Total Score
         </button>
       </div>
     </div>
@@ -731,7 +731,7 @@
 
       <div class="score-grid">
         <div>
-          <div class="score-item-label">Official Score</div>
+          <div class="score-item-label">Total Score</div>
           <div class="score-item-val" id="modalScoreVal">94</div>
           <span id="modalScoreMax" style="font-size: 0.75rem; color: var(--text-muted);">/ 100 pts</span>
         </div>
@@ -1015,85 +1015,85 @@
         {"id": 50, "question": "A regulatory 'No U-turn' traffic sign and a pavement marking with outward-pointing arrows have the same meaning.", "correct": false, "explanation": "The sign marks the beginning of the prohibition, while the pavement marking indicates the end of the restriction."}
       ],
       "6": [
-        {"id": 1, "lesson": "Lesson 1: Driver Responsibilities & Etiquette", "question": "It is sufficient when driving to obey traffic regulations; there is no need to worry about give-and-take with other drivers and pedestrians.", "correct": false, "explanation": "Safe driving requires not only following the law, but also mutual consideration and give-and-take with other road users."},
-        {"id": 2, "lesson": "Lesson 1: Driver Responsibilities & Etiquette", "question": "One must not think only of one's own convenience when driving and do things such as making excessive noise that disturbs people living alongside the road on which you are traveling.", "correct": true, "explanation": "Drivers must respect roadside residents and refrain from causing disturbance, engine revving, or undue noise."},
-        {"id": 3, "lesson": "Lesson 1: Driver Responsibilities & Etiquette", "question": "The driver is not responsible for accidents caused by passengers accidentally opening car doors.", "correct": false, "explanation": "The driver is responsible for overall vehicle safety, including ensuring passengers do not open doors carelessly."},
-        {"id": 4, "lesson": "Lesson 1: Purpose of Road Traffic Law", "question": "Driving in accordance with traffic regulations helps protect the lives of other people and your own life too.", "correct": true, "explanation": "Complying with traffic laws protects other road users as well as yourself."},
-        {"id": 5, "lesson": "Lesson 1: Purpose of Road Traffic Law", "question": "The goals of the Road Traffic Law are to prevent danger on the nation's roads, to ensure traffic safety, and to promote the smooth movement of traffic, but not to prevent traffic pollution.", "correct": false, "explanation": "Preventing traffic pollution is explicitly defined as one of the primary statutory purposes of the Road Traffic Law."},
-        {"id": 6, "lesson": "Lesson 1: Seatbelts & Riding Gear", "question": "Seatbelts have a variety of beneficial effects, such as reducing injury should an accident occur and helping to reduce fatigue while driving.", "correct": true, "explanation": "Seatbelts prevent severe collision impacts and stabilize posture, lessening driving fatigue."},
-        {"id": 7, "lesson": "Lesson 1: Seatbelts & Riding Gear", "question": "When riding a motorcycle, you should wear clothing that exposes as much of your skin as possible.", "correct": false, "explanation": "Motorcyclists must wear protective clothing covering the skin fully to prevent severe abrasions during falls."},
-        {"id": 8, "lesson": "Lesson 2: Traffic Signals & Hand Signals", "question": "A green light means all vehicles may proceed straight ahead or turn to the left or right.", "correct": false, "explanation": "Mopeds executing two-step right turns and light vehicles (bicycles) cannot turn right directly on green."},
-        {"id": 9, "lesson": "Lesson 2: Traffic Signals & Hand Signals", "question": "A police officer holding arms horizontally means the same thing as a yellow light for traffic approaching the front or back of the officer.", "correct": false, "explanation": "Traffic approaching the front or back of an officer whose arms are held horizontally faces the equivalent of a RED light."},
-        {"id": 10, "lesson": "Lesson 2: Traffic Signals & Hand Signals", "question": "At an intersection with a traffic signal and a stop line marked on the road, you should stop immediately before the stop line.", "correct": true, "explanation": "Where a stop line exists, vehicles must stop immediately before that line."},
-        {"id": 11, "lesson": "Lesson 2: Signal Changes & Lagging Pedestrians", "question": "When a signal changes from yellow to red the signal for cross traffic changes to green immediately, so the cross traffic can proceed right away.", "correct": false, "explanation": "Signals often have all-red clearance intervals or staggered timing; do not assume the light is green."},
-        {"id": 12, "lesson": "Lesson 2: Signal Changes & Lagging Pedestrians", "question": "If a large truck in the lane next to you does not proceed when the signal changes to green, it is wise to assume that there may be lagging pedestrians.", "correct": true, "explanation": "A large stationary vehicle blocks sight lines; anticipate pedestrians finishing crossing in front of it."},
-        {"id": 13, "lesson": "Lesson 3: Traffic Signs, Markings & Police Priority", "question": "There are five types of main signs: regulatory signs, designation signs, warning signs, guidance signs, and auxiliary signs.", "correct": false, "explanation": "There are four types of main signs. Auxiliary signs are supplementary, not main signs."},
-        {"id": 14, "lesson": "Lesson 3: Traffic Signs, Markings & Police Priority", "question": "Pavement markings are lines, symbols, letters, etc., formed on the road using paint, rivets, etc., and they are of two types: regulatory markings and designation markings.", "correct": true, "explanation": "Road markings are classified into regulatory markings and designation markings."},
-        {"id": 15, "lesson": "Lesson 3: Traffic Signs, Markings & Police Priority", "question": "The circular red-bordered sign ('Closed to Vehicles') means 'closed to all traffic,' indicating that pedestrians, vehicles, and streetcars must not access the designated road.", "correct": false, "explanation": "The circular sign with a red border means 'Road Closed to Vehicles' (車両通行止め); pedestrians are still permitted."},
-        {"id": 16, "lesson": "Lesson 3: Traffic Signs, Markings & Police Priority", "question": "The vertical 'No U-Turn' regulatory sign and the painted 'No U-Turn' road marking mean the same thing.", "correct": true, "explanation": "Both the vertical regulatory sign and the painted pavement marking prohibit U-turns."},
-        {"id": 17, "lesson": "Lesson 3: Traffic Signs, Markings & Police Priority", "question": "If directed to do so by a police officer in order to relieve congestion, it is permissible to drive on a pedestrian path.", "correct": true, "explanation": "Manual traffic directions given by an on-site police officer take legal precedence over signs and markings."},
-        {"id": 18, "lesson": "Lesson 4: Lane Driving & Centerlines", "question": "On roads without vehicular lanes you may proceed on any part of the road to the left of the center of the road.", "correct": false, "explanation": "On roads without marked lanes, vehicles must keep to the left side of the left half."},
-        {"id": 19, "lesson": "Lesson 4: Lane Driving & Centerlines", "question": "There are times when the center line is not located in the physical center of the road.", "correct": true, "explanation": "Center lines can be offset to accommodate uneven lane numbers or time-based directional changes."},
-        {"id": 20, "lesson": "Lesson 4: Lane Driving & Centerlines", "question": "On roads with two vehicular lanes for traffic traveling in the same direction, faster vehicles use the right lane and slower vehicles use the left lane.", "correct": false, "explanation": "All vehicles must travel in the left lane, keeping the right lane reserved for overtaking or right turns."},
-        {"id": 21, "lesson": "Lesson 4: Pedestrian Walkways, Safety Zones & Sidewalks", "question": "You may drive through a safety zone if there are no pedestrians inside it.", "correct": false, "explanation": "Driving into or through a safety zone is strictly prohibited under all circumstances."},
-        {"id": 22, "lesson": "Lesson 4: Pedestrian Walkways, Safety Zones & Sidewalks", "question": "The chevron-hatched pavement marking is used to designate a no stopping zone.", "correct": false, "explanation": "The striped chevron marking designates a 'No Entry Zone' (立ち入り禁止部分), not a no stopping zone."},
-        {"id": 23, "lesson": "Lesson 4: Pedestrian Walkways, Safety Zones & Sidewalks", "question": "Vehicles of all types may drive on pedestrian walkways so long as they watch out for pedestrians and drive slowly.", "correct": false, "explanation": "Vehicles are forbidden from driving on pedestrian walkways."},
-        {"id": 24, "lesson": "Lesson 4: Pedestrian Walkways, Safety Zones & Sidewalks", "question": "The 'Passage on Track Permitted' sign means that regular passenger vehicles only are permitted to drive on streetcar tracks.", "correct": false, "explanation": "The sign permits all automobiles, not regular passenger vehicles only."},
-        {"id": 25, "lesson": "Lesson 4: Pedestrian Walkways, Safety Zones & Sidewalks", "question": "It is permissible to only slow down before driving across a sidewalk or side strip if it is clear that there are no pedestrians around.", "correct": false, "explanation": "Vehicles must come to an absolute complete stop before crossing a sidewalk or side strip."},
-        {"id": 26, "lesson": "Lesson 5: Emergency Vehicles", "question": "In a location other than at or near an intersection, you must yield the road to approaching emergency vehicles by moving to the left side of the road (except on one way roads).", "correct": true, "explanation": "Away from intersections, vehicles pull over to the left to yield right of way."},
-        {"id": 27, "lesson": "Lesson 5: Emergency Vehicles", "question": "You must always yield the road to approaching emergency vehicles by moving to the left side of the road, even on one way roads.", "correct": false, "explanation": "On one-way streets, vehicles may pull over to the right side if moving left would obstruct the emergency vehicle."},
-        {"id": 28, "lesson": "Lesson 5: Priority & Exclusive Bus Lanes", "question": "Special light equipment, mopeds, and light vehicles may use lanes designated by the exclusive bus lane sign (専用).", "correct": true, "explanation": "Small special equipment, mopeds, and bicycles are legally exempt and may use exclusive bus lanes."},
-        {"id": 29, "lesson": "Lesson 5: Priority & Exclusive Bus Lanes", "question": "Vehicles may use lanes designated as priority lanes for local buses or similar by signs or pavement markings when traffic is congested.", "correct": false, "explanation": "Vehicles must not use priority bus lanes if traffic congestion would prevent them from vacating immediately for an approaching bus."},
-        {"id": 30, "lesson": "Lesson 5: Priority & Exclusive Bus Lanes", "question": "If you are driving in a priority lane for local buses or similar, and a school bus for nursery school or kindergarten students approaches, you must leave the priority lane.", "correct": true, "explanation": "School and kindergarten buses are protected under 'local buses or similar' priority rules."},
-        {"id": 31, "lesson": "Lesson 6: Intersections & Turning Mechanics", "question": "In order to make a right turn at an intersection from a two-way street (except roundabout), the automobile should initially approach the intersection as close to the center of the roadway as possible and proceed closely inside the center point of the intersection while slowing down.", "correct": true, "explanation": "Keep to the center in advance, slow down, and turn immediately inside the center point."},
-        {"id": 32, "lesson": "Lesson 6: Intersections & Turning Mechanics", "question": "The blue circular sign with a diagonal white arrow pointing down-left indicates that you must proceed past the sign on the right side.", "correct": false, "explanation": "The sign with a diagonal arrow pointing down-left designates passing on the left side."},
-        {"id": 33, "lesson": "Lesson 6: Intersections & Turning Mechanics", "question": "General mopeds should use the same method as other automobiles to execute right turns at intersections (unless they are attempting to execute a right turn using the two-step method).", "correct": true, "explanation": "Unless required to perform a two-step right turn, mopeds execute direct right turns like automobiles."},
-        {"id": 34, "lesson": "Lesson 6: Intersections & Turning Mechanics", "question": "The term wheel base differential refers to the difference in the position of the front and rear wheels when a vehicle executes a turn.", "correct": true, "explanation": "Wheelbase differential refers to the inner rear wheel tracking inside the front wheel turning path."},
-        {"id": 35, "lesson": "Lesson 6: Intersections & Turning Mechanics", "question": "Wheel base differential occurs when executing left turns but not when executing right turns.", "correct": false, "explanation": "Wheelbase differential occurs when making both left turns and right turns."},
-        {"id": 36, "lesson": "Lesson 6: Intersections & Turning Mechanics", "question": "At an uncontrolled intersection, vehicle A on a narrow cross street may proceed before vehicle B on the wide priority street.", "correct": false, "explanation": "Traffic on the wider priority street (Vehicle B) has right of way over vehicle A on the narrow street."},
-        {"id": 37, "lesson": "Lesson 6: Railway Crossings", "question": "If the alarm is not sounding and the crossing gate is up, you may proceed through the railway crossing without stopping.", "correct": false, "explanation": "Drivers must always stop completely before a railway crossing to check for safety."},
-        {"id": 38, "lesson": "Lesson 6: Railway Crossings", "question": "When proceeding through a railway crossing, you should not shift gears and you should stay close to the center and proceed without stopping.", "correct": true, "explanation": "Crossing in low gear without shifting prevents engine stalling on tracks."},
-        {"id": 39, "lesson": "Lesson 6: Railway Crossings", "question": "If you have stopped at a railway crossing to check if it is safe and the alarm begins to sound, you should proceed across quickly.", "correct": false, "explanation": "Never enter a railway crossing after the alarm starts sounding or the gate begins to lower."},
-        {"id": 40, "lesson": "Lesson 7: Speed Limits & Stopping Distance", "question": "The maximum permitted speed for regular trucks on general purpose roads with no speed limit indicated by signs or pavement markings is 50 kilometers per hour.", "correct": false, "explanation": "Statutory maximum speed on general roads for both regular passenger cars and trucks is 60 km/h."},
-        {"id": 41, "lesson": "Lesson 7: Speed Limits & Stopping Distance", "question": "On general purpose roads with no speed limit indicated by signs or pavement markings the maximum permitted speed for large-size motorcycles is 60 kilometers per hour and that for regular motorcycles is 50 kilometers per hour.", "correct": false, "explanation": "Both large and regular motorcycles have a statutory general road limit of 60 km/h."},
-        {"id": 42, "lesson": "Lesson 7: Speed Limits & Stopping Distance", "question": "On roads with the 50 km/h sign the maximum permitted speed for general mopeds is 30 kilometers per hour.", "correct": true, "explanation": "Mopeds are legally capped at their statutory limit of 30 km/h under all circumstances."},
-        {"id": 43, "lesson": "Lesson 7: Speed Limits & Stopping Distance", "question": "The stopping distance increases if the driver is tired, if the road surface is wet from rain, or if the vehicle is carrying a heavy load.", "correct": true, "explanation": "Fatigue lengthens reaction distance; wet surfaces and heavy loads lengthen braking distance."},
-        {"id": 44, "lesson": "Lesson 7: Braking & Slowing Down", "question": "When braking, you should initially press down on the brake pedal as hard as you can.", "correct": false, "explanation": "Depress the brake pedal gently at first, then increase pressure to stop safely without skidding."},
-        {"id": 45, "lesson": "Lesson 7: Braking & Slowing Down", "question": "When braking on a two-wheeled vehicle, you should apply the front and rear wheel brakes simultaneously.", "correct": true, "explanation": "Applying both front and rear brakes simultaneously ensures balanced stopping."},
-        {"id": 46, "lesson": "Lesson 7: Braking & Slowing Down", "question": "Slowing down from a speed of 60 kilometers per hour to a speed of 20 kilometers per hour constitutes 'slowing down.'", "correct": false, "explanation": "'Slowing down' (徐行) strictly means a speed allowing an immediate complete stop (under 10 km/h)."},
-        {"id": 47, "lesson": "Lesson 7: Braking & Slowing Down", "question": "You must slow down at corners in the road even if visibility is good.", "correct": true, "explanation": "Road corners and sharp bends legally mandate slowing down (徐行) regardless of visibility."},
-        {"id": 48, "lesson": "Lesson 7: Braking & Slowing Down", "question": "You must slow down on upward or downward slopes with a steep incline.", "correct": false, "explanation": "Slowing down (徐行) is mandatory on steep downward slopes, but not on steep upward slopes."},
-        {"id": 49, "lesson": "Lesson 8: Pedestrians, Safety Zones & Streetcars", "question": "When passing near a pedestrian, specified small moped or bicycle, you must leave a safe, wide berth or slow down.", "correct": true, "explanation": "Maintain a wide lateral safety margin, or slow down (徐行) if sufficient clearance is unavailable."},
-        {"id": 50, "lesson": "Lesson 8: Pedestrians, Safety Zones & Streetcars", "question": "When driving past a safety zone, you must slow down even if there are no pedestrians present.", "correct": false, "explanation": "Slowing down is required only when pedestrians are present in or near the safety zone."},
-        {"id": 51, "lesson": "Lesson 8: Pedestrians, Safety Zones & Streetcars", "question": "When approaching from the rear of a streetcar stopped at a streetcar stop, and there is a safety zone, you can just slow down even if there are passengers getting on and off.", "correct": true, "explanation": "When a safety zone platform is present, passing vehicles may proceed slowly (徐行) as passengers board or alight."},
-        {"id": 52, "lesson": "Lesson 8: Pedestrians, Safety Zones & Streetcars", "question": "When passing alongside a vehicle stopped at a pedestrian crossing, you must watch out for pedestrians and slow down.", "correct": false, "explanation": "Drivers must bring the vehicle to an absolute complete stop before passing a vehicle stopped at a crosswalk."},
-        {"id": 53, "lesson": "Lesson 8: Protecting Children & Marked Vehicles", "question": "Children can become absorbed in the object of their attention and suddenly dash into the road, so when you see a child, you must be especially careful in your driving.", "correct": true, "explanation": "Children dart out unexpectedly; slow down or stop to protect them."},
-        {"id": 54, "lesson": "Lesson 8: Protecting Children & Marked Vehicles", "question": "You must not overtake or pass a vehicle that displays a novice driver sign or senior driver sign.", "correct": false, "explanation": "Overtaking or passing them normally is permitted; cutting in front of them or crowding them dangerously is prohibited."},
-        {"id": 55, "lesson": "Lesson 9: Signaling Rules & Distance", "question": "When intending to change lanes, check your position first, then signal.", "correct": true, "explanation": "Verify safety in mirrors and blind spots first, then activate the turn signal."},
-        {"id": 56, "lesson": "Lesson 9: Signaling Rules & Distance", "question": "When intending to turn left or right, signal three seconds before attempting the action.", "correct": false, "explanation": "Turn signals for left or right turns must be initiated 30 meters before the turn (3 seconds is for lane changes)."},
-        {"id": 57, "lesson": "Lesson 9: Signaling Rules & Distance", "question": "When seen from behind, bending the left arm upward 90 degrees is the same as operating the right direction indicator.", "correct": true, "explanation": "Bending the left arm upward at 90 degrees signals a right turn."},
-        {"id": 58, "lesson": "Lesson 9: Signaling Rules & Distance", "question": "When making a left or right turn, for example, you must continue to signal until the action has been completed.", "correct": true, "explanation": "Signaling must be kept active throughout the entire maneuver and canceled immediately after completion."},
-        {"id": 59, "lesson": "Lesson 9: Horn Use & Abuse", "question": "In places where the 'Sound Horn' sign is found, you must sound your horn.", "correct": true, "explanation": "The 'Sound Horn' regulatory sign mandates sounding the vehicle's horn."},
-        {"id": 60, "lesson": "Lesson 9: Horn Use & Abuse", "question": "Even if the area is not marked by sounding zone signs, if visibility at an intersection is poor, you must sound your horn.", "correct": false, "explanation": "Horns may only be sounded where designated by signs or to avoid imminent danger. Slow down instead."},
-        {"id": 61, "lesson": "Lesson 10: Yellow Lines & Emergency Clearance", "question": "When vehicular lanes are demarcated by a yellow line, you cannot change lanes by crossing the line even if you need to make a right or left turn.", "correct": true, "explanation": "Crossing a solid yellow lane line is prohibited even to position for a turn."},
-        {"id": 62, "lesson": "Lesson 10: Yellow Lines & Emergency Clearance", "question": "Even if a vehicular lane is demarcated by a yellow line, you can cross it to change lanes if moving aside to allow an emergency vehicle to pass.", "correct": true, "explanation": "Yielding to approaching emergency vehicles is an authorized exception to yellow lines."},
-        {"id": 63, "lesson": "Lesson 10: Yellow Lines & Emergency Clearance", "question": "If you see 'No U-Turn' and 'No Vehicle Crossing' signs together, reversing is not permitted in that zone.", "correct": false, "explanation": "Prohibiting U-turns and vehicle crossings does not prohibit reversing."},
-        {"id": 64, "lesson": "Lesson 11: Overtaking Prohibitions", "question": "When the vehicle in front of you is attempting to overtake an automobile, you are not allowed to start overtaking.", "correct": true, "explanation": "Double overtaking of automobiles is extremely hazardous and strictly prohibited."},
-        {"id": 65, "lesson": "Lesson 11: Overtaking Prohibitions", "question": "Even in places where overtaking is prohibited, overtaking a general moped is permitted.", "correct": false, "explanation": "In designated no-overtaking zones, overtaking mopeds is also prohibited."},
-        {"id": 66, "lesson": "Lesson 11: Overtaking Prohibitions", "question": "On roads where the 'No Overtaking' sign (追越し禁止) is displayed, even if you do not need to use the right-hand part of the road to pass, you must not change lanes or move alongside an automobile or general moped in order to overtake it.", "correct": true, "explanation": "The auxiliary text '追越し禁止' bans all overtaking entirely, even within the lane."},
-        {"id": 67, "lesson": "Lesson 11: Overtaking Prohibitions", "question": "Overtaking is permitted on curves when you can see far enough ahead.", "correct": false, "explanation": "Curves and bends are strictly prohibited overtaking zones regardless of visibility."},
-        {"id": 68, "lesson": "Lesson 11: Speed Limits & Being Overtaken", "question": "When overtaking, going slightly over the speed limit is something unavoidable.", "correct": false, "explanation": "Exceeding the maximum speed limit is never permitted, even while overtaking."},
-        {"id": 69, "lesson": "Lesson 11: Speed Limits & Being Overtaken", "question": "When a vehicle is being overtaken, it is not required to give way, even if there is not enough room.", "correct": false, "explanation": "If space is tight, the vehicle being overtaken must yield to the left and avoid accelerating."},
-        {"id": 70, "lesson": "Lesson 12: Oncoming Traffic & Obstacles", "question": "When passing oncoming traffic, it is necessary to keep a safe passing clearance.", "correct": true, "explanation": "Drivers must maintain safe lateral distance when passing oncoming vehicles."},
-        {"id": 71, "lesson": "Lesson 12: Oncoming Traffic & Obstacles", "question": "In places where there is an obstacle on the road ahead, the first vehicle to reach the obstacle has the right of way.", "correct": false, "explanation": "The vehicle facing the obstacle must slow down or stop to yield right of way to oncoming traffic."},
-        {"id": 72, "lesson": "Lesson 13: License Administration & Novice Period", "question": "When there are changes to personal information such as legal residence, address, or name, it is permissible to report the change to your local public safety commission upon the next license renewal.", "correct": false, "explanation": "Changes to name, domicile, or address must be reported to the Public Safety Commission immediately."},
-        {"id": 73, "lesson": "Lesson 13: License Administration & Novice Period", "question": "A license may be renewed two months prior to the end of its term of validity.", "correct": true, "explanation": "In the textbook answer key for P.140 Q2, this statement is marked True (◯)."},
-        {"id": 74, "lesson": "Lesson 13: License Administration & Novice Period", "question": "Prior to being issued a license, if you commit a traffic violation or cause an accident, you may not be able to receive the license or issuance of the license may be withheld for a certain period of time.", "correct": true, "explanation": "Pre-licensing violations can lead to denial or withholding of the driver's license."},
-        {"id": 75, "lesson": "Lesson 13: License Administration & Novice Period", "question": "If you have committed a traffic violation during the novice-driver term and have received a notice that requires you to take a novice-driver course but you do not take the course, you will have to take the examination again.", "correct": true, "explanation": "Failure to attend the required novice driver's course results in a re-examination requirement."},
-        {"id": 76, "lesson": "Lesson 14: Automatic & Autonomous Vehicles", "question": "Because vehicles with automatic transmissions are less dangerous than those with manual transmissions, drivers can pay less attention to driving as long as they understand the basics of AT operation.", "correct": false, "explanation": "AT vehicles require vigilance against unintended creeping and sudden acceleration hazards."},
-        {"id": 77, "lesson": "Lesson 14: Automatic & Autonomous Vehicles", "question": "Putting an automatic transmission vehicle in neutral while traveling downhill is a way to save fuel.", "correct": false, "explanation": "Coasting in neutral downhill eliminates engine braking, overheating foot brakes and creating vapor lock."},
-        {"id": 78, "lesson": "Lesson 14: Automatic & Autonomous Vehicles", "question": "Because automatic transmission two-wheeled vehicles do not have a clutch, there is a danger of sudden acceleration if the throttle is turned too quickly.", "correct": true, "explanation": "Abrupt throttle twist on clutchless AT bikes leads to sudden jack-rabbit starts."},
-        {"id": 79, "lesson": "Lesson 14: Automatic & Autonomous Vehicles", "question": "A driver using the automatic operation device may take a nap for a short period of time while driving.", "correct": false, "explanation": "Drivers must remain awake and prepared to take over vehicle control immediately if prompted."}
+        {"id": 1, "lesson": "Topic: Driver Responsibilities & Etiquette", "question": "It is sufficient when driving to obey traffic regulations; there is no need to worry about give-and-take with other drivers and pedestrians.", "correct": false, "explanation": "Safe driving requires not only following the law, but also mutual consideration and give-and-take with other road users."},
+        {"id": 2, "lesson": "Topic: Driver Responsibilities & Etiquette", "question": "One must not think only of one's own convenience when driving and do things such as making excessive noise that disturbs people living alongside the road on which you are traveling.", "correct": true, "explanation": "Drivers must respect roadside residents and refrain from causing disturbance, engine revving, or undue noise."},
+        {"id": 3, "lesson": "Topic: Driver Responsibilities & Etiquette", "question": "The driver is not responsible for accidents caused by passengers accidentally opening car doors.", "correct": false, "explanation": "The driver is responsible for overall vehicle safety, including ensuring passengers do not open doors carelessly."},
+        {"id": 4, "lesson": "Topic: Purpose of Road Traffic Law", "question": "Driving in accordance with traffic regulations helps protect the lives of other people and your own life too.", "correct": true, "explanation": "Complying with traffic laws protects other road users as well as yourself."},
+        {"id": 5, "lesson": "Topic: Purpose of Road Traffic Law", "question": "The goals of the Road Traffic Law are to prevent danger on the nation's roads, to ensure traffic safety, and to promote the smooth movement of traffic, but not to prevent traffic pollution.", "correct": false, "explanation": "Preventing traffic pollution is explicitly defined as one of the primary statutory purposes of the Road Traffic Law."},
+        {"id": 6, "lesson": "Topic: Seatbelts & Riding Gear", "question": "Seatbelts have a variety of beneficial effects, such as reducing injury should an accident occur and helping to reduce fatigue while driving.", "correct": true, "explanation": "Seatbelts prevent severe collision impacts and stabilize posture, lessening driving fatigue."},
+        {"id": 7, "lesson": "Topic: Seatbelts & Riding Gear", "question": "When riding a motorcycle, you should wear clothing that exposes as much of your skin as possible.", "correct": false, "explanation": "Motorcyclists must wear protective clothing covering the skin fully to prevent severe abrasions during falls."},
+        {"id": 8, "lesson": "Topic: Traffic Signals & Hand Signals", "question": "A green light means all vehicles may proceed straight ahead or turn to the left or right.", "correct": false, "explanation": "Mopeds executing two-step right turns and light vehicles (bicycles) cannot turn right directly on green."},
+        {"id": 9, "lesson": "Topic: Traffic Signals & Hand Signals", "question": "A police officer holding arms horizontally means the same thing as a yellow light for traffic approaching the front or back of the officer.", "correct": false, "explanation": "Traffic approaching the front or back of an officer whose arms are held horizontally faces the equivalent of a RED light."},
+        {"id": 10, "lesson": "Topic: Traffic Signals & Hand Signals", "question": "At an intersection with a traffic signal and a stop line marked on the road, you should stop immediately before the stop line.", "correct": true, "explanation": "Where a stop line exists, vehicles must stop immediately before that line."},
+        {"id": 11, "lesson": "Topic: Signal Changes & Lagging Pedestrians", "question": "When a signal changes from yellow to red the signal for cross traffic changes to green immediately, so the cross traffic can proceed right away.", "correct": false, "explanation": "Signals often have all-red clearance intervals or staggered timing; do not assume the light is green."},
+        {"id": 12, "lesson": "Topic: Signal Changes & Lagging Pedestrians", "question": "If a large truck in the lane next to you does not proceed when the signal changes to green, it is wise to assume that there may be lagging pedestrians.", "correct": true, "explanation": "A large stationary vehicle blocks sight lines; anticipate pedestrians finishing crossing in front of it."},
+        {"id": 13, "lesson": "Topic: Traffic Signs, Markings & Police Priority", "question": "There are five types of main signs: regulatory signs, designation signs, warning signs, guidance signs, and auxiliary signs.", "correct": false, "explanation": "There are four types of main signs. Auxiliary signs are supplementary, not main signs."},
+        {"id": 14, "lesson": "Topic: Traffic Signs, Markings & Police Priority", "question": "Pavement markings are lines, symbols, letters, etc., formed on the road using paint, rivets, etc., and they are of two types: regulatory markings and designation markings.", "correct": true, "explanation": "Road markings are classified into regulatory markings and designation markings."},
+        {"id": 15, "lesson": "Topic: Traffic Signs, Markings & Police Priority", "question": "The circular red-bordered sign ('Closed to Vehicles') means 'closed to all traffic,' indicating that pedestrians, vehicles, and streetcars must not access the designated road.", "correct": false, "explanation": "The circular sign with a red border means 'Road Closed to Vehicles' (車両通行止め); pedestrians are still permitted."},
+        {"id": 16, "lesson": "Topic: Traffic Signs, Markings & Police Priority", "question": "The vertical 'No U-Turn' regulatory sign and the painted 'No U-Turn' road marking mean the same thing.", "correct": true, "explanation": "Both the vertical regulatory sign and the painted pavement marking prohibit U-turns."},
+        {"id": 17, "lesson": "Topic: Traffic Signs, Markings & Police Priority", "question": "If directed to do so by a police officer in order to relieve congestion, it is permissible to drive on a pedestrian path.", "correct": true, "explanation": "Manual traffic directions given by an on-site police officer take legal precedence over signs and markings."},
+        {"id": 18, "lesson": "Topic: Lane Driving & Centerlines", "question": "On roads without vehicular lanes you may proceed on any part of the road to the left of the center of the road.", "correct": false, "explanation": "On roads without marked lanes, vehicles must keep to the left side of the left half."},
+        {"id": 19, "lesson": "Topic: Lane Driving & Centerlines", "question": "There are times when the center line is not located in the physical center of the road.", "correct": true, "explanation": "Center lines can be offset to accommodate uneven lane numbers or time-based directional changes."},
+        {"id": 20, "lesson": "Topic: Lane Driving & Centerlines", "question": "On roads with two vehicular lanes for traffic traveling in the same direction, faster vehicles use the right lane and slower vehicles use the left lane.", "correct": false, "explanation": "All vehicles must travel in the left lane, keeping the right lane reserved for overtaking or right turns."},
+        {"id": 21, "lesson": "Topic: Pedestrian Walkways, Safety Zones & Sidewalks", "question": "You may drive through a safety zone if there are no pedestrians inside it.", "correct": false, "explanation": "Driving into or through a safety zone is strictly prohibited under all circumstances."},
+        {"id": 22, "lesson": "Topic: Pedestrian Walkways, Safety Zones & Sidewalks", "question": "The chevron-hatched pavement marking is used to designate a no stopping zone.", "correct": false, "explanation": "The striped chevron marking designates a 'No Entry Zone' (立ち入り禁止部分), not a no stopping zone."},
+        {"id": 23, "lesson": "Topic: Pedestrian Walkways, Safety Zones & Sidewalks", "question": "Vehicles of all types may drive on pedestrian walkways so long as they watch out for pedestrians and drive slowly.", "correct": false, "explanation": "Vehicles are forbidden from driving on pedestrian walkways."},
+        {"id": 24, "lesson": "Topic: Pedestrian Walkways, Safety Zones & Sidewalks", "question": "The 'Passage on Track Permitted' sign means that regular passenger vehicles only are permitted to drive on streetcar tracks.", "correct": false, "explanation": "The sign permits all automobiles, not regular passenger vehicles only."},
+        {"id": 25, "lesson": "Topic: Pedestrian Walkways, Safety Zones & Sidewalks", "question": "It is permissible to only slow down before driving across a sidewalk or side strip if it is clear that there are no pedestrians around.", "correct": false, "explanation": "Vehicles must come to an absolute complete stop before crossing a sidewalk or side strip."},
+        {"id": 26, "lesson": "Topic: Emergency Vehicles", "question": "In a location other than at or near an intersection, you must yield the road to approaching emergency vehicles by moving to the left side of the road (except on one way roads).", "correct": true, "explanation": "Away from intersections, vehicles pull over to the left to yield right of way."},
+        {"id": 27, "lesson": "Topic: Emergency Vehicles", "question": "You must always yield the road to approaching emergency vehicles by moving to the left side of the road, even on one way roads.", "correct": false, "explanation": "On one-way streets, vehicles may pull over to the right side if moving left would obstruct the emergency vehicle."},
+        {"id": 28, "lesson": "Topic: Priority & Exclusive Bus Lanes", "question": "Special light equipment, mopeds, and light vehicles may use lanes designated by the exclusive bus lane sign (専用).", "correct": true, "explanation": "Small special equipment, mopeds, and bicycles are legally exempt and may use exclusive bus lanes."},
+        {"id": 29, "lesson": "Topic: Priority & Exclusive Bus Lanes", "question": "Vehicles may use lanes designated as priority lanes for local buses or similar by signs or pavement markings when traffic is congested.", "correct": false, "explanation": "Vehicles must not use priority bus lanes if traffic congestion would prevent them from vacating immediately for an approaching bus."},
+        {"id": 30, "lesson": "Topic: Priority & Exclusive Bus Lanes", "question": "If you are driving in a priority lane for local buses or similar, and a school bus for nursery school or kindergarten students approaches, you must leave the priority lane.", "correct": true, "explanation": "School and kindergarten buses are protected under 'local buses or similar' priority rules."},
+        {"id": 31, "lesson": "Topic: Intersections & Turning Mechanics", "question": "In order to make a right turn at an intersection from a two-way street (except roundabout), the automobile should initially approach the intersection as close to the center of the roadway as possible and proceed closely inside the center point of the intersection while slowing down.", "correct": true, "explanation": "Keep to the center in advance, slow down, and turn immediately inside the center point."},
+        {"id": 32, "lesson": "Topic: Intersections & Turning Mechanics", "question": "The blue circular sign with a diagonal white arrow pointing down-left indicates that you must proceed past the sign on the right side.", "correct": false, "explanation": "The sign with a diagonal arrow pointing down-left designates passing on the left side."},
+        {"id": 33, "lesson": "Topic: Intersections & Turning Mechanics", "question": "General mopeds should use the same method as other automobiles to execute right turns at intersections (unless they are attempting to execute a right turn using the two-step method).", "correct": true, "explanation": "Unless required to perform a two-step right turn, mopeds execute direct right turns like automobiles."},
+        {"id": 34, "lesson": "Topic: Intersections & Turning Mechanics", "question": "The term wheel base differential refers to the difference in the position of the front and rear wheels when a vehicle executes a turn.", "correct": true, "explanation": "Wheelbase differential refers to the inner rear wheel tracking inside the front wheel turning path."},
+        {"id": 35, "lesson": "Topic: Intersections & Turning Mechanics", "question": "Wheel base differential occurs when executing left turns but not when executing right turns.", "correct": false, "explanation": "Wheelbase differential occurs when making both left turns and right turns."},
+        {"id": 36, "lesson": "Topic: Intersections & Turning Mechanics", "question": "At an uncontrolled intersection, vehicle A on a narrow cross street may proceed before vehicle B on the wide priority street.", "correct": false, "explanation": "Traffic on the wider priority street (Vehicle B) has right of way over vehicle A on the narrow street."},
+        {"id": 37, "lesson": "Topic: Railway Crossings", "question": "If the alarm is not sounding and the crossing gate is up, you may proceed through the railway crossing without stopping.", "correct": false, "explanation": "Drivers must always stop completely before a railway crossing to check for safety."},
+        {"id": 38, "lesson": "Topic: Railway Crossings", "question": "When proceeding through a railway crossing, you should not shift gears and you should stay close to the center and proceed without stopping.", "correct": true, "explanation": "Crossing in low gear without shifting prevents engine stalling on tracks."},
+        {"id": 39, "lesson": "Topic: Railway Crossings", "question": "If you have stopped at a railway crossing to check if it is safe and the alarm begins to sound, you should proceed across quickly.", "correct": false, "explanation": "Never enter a railway crossing after the alarm starts sounding or the gate begins to lower."},
+        {"id": 40, "lesson": "Topic: Speed Limits & Stopping Distance", "question": "The maximum permitted speed for regular trucks on general purpose roads with no speed limit indicated by signs or pavement markings is 50 kilometers per hour.", "correct": false, "explanation": "Statutory maximum speed on general roads for both regular passenger cars and trucks is 60 km/h."},
+        {"id": 41, "lesson": "Topic: Speed Limits & Stopping Distance", "question": "On general purpose roads with no speed limit indicated by signs or pavement markings the maximum permitted speed for large-size motorcycles is 60 kilometers per hour and that for regular motorcycles is 50 kilometers per hour.", "correct": false, "explanation": "Both large and regular motorcycles have a statutory general road limit of 60 km/h."},
+        {"id": 42, "lesson": "Topic: Speed Limits & Stopping Distance", "question": "On roads with the 50 km/h sign the maximum permitted speed for general mopeds is 30 kilometers per hour.", "correct": true, "explanation": "Mopeds are legally capped at their statutory limit of 30 km/h under all circumstances."},
+        {"id": 43, "lesson": "Topic: Speed Limits & Stopping Distance", "question": "The stopping distance increases if the driver is tired, if the road surface is wet from rain, or if the vehicle is carrying a heavy load.", "correct": true, "explanation": "Fatigue lengthens reaction distance; wet surfaces and heavy loads lengthen braking distance."},
+        {"id": 44, "lesson": "Topic: Braking & Slowing Down", "question": "When braking, you should initially press down on the brake pedal as hard as you can.", "correct": false, "explanation": "Depress the brake pedal gently at first, then increase pressure to stop safely without skidding."},
+        {"id": 45, "lesson": "Topic: Braking & Slowing Down", "question": "When braking on a two-wheeled vehicle, you should apply the front and rear wheel brakes simultaneously.", "correct": true, "explanation": "Applying both front and rear brakes simultaneously ensures balanced stopping."},
+        {"id": 46, "lesson": "Topic: Braking & Slowing Down", "question": "Slowing down from a speed of 60 kilometers per hour to a speed of 20 kilometers per hour constitutes 'slowing down.'", "correct": false, "explanation": "'Slowing down' (徐行) strictly means a speed allowing an immediate complete stop (under 10 km/h)."},
+        {"id": 47, "lesson": "Topic: Braking & Slowing Down", "question": "You must slow down at corners in the road even if visibility is good.", "correct": true, "explanation": "Road corners and sharp bends legally mandate slowing down (徐行) regardless of visibility."},
+        {"id": 48, "lesson": "Topic: Braking & Slowing Down", "question": "You must slow down on upward or downward slopes with a steep incline.", "correct": false, "explanation": "Slowing down (徐行) is mandatory on steep downward slopes, but not on steep upward slopes."},
+        {"id": 49, "lesson": "Topic: Pedestrians, Safety Zones & Streetcars", "question": "When passing near a pedestrian, specified small moped or bicycle, you must leave a safe, wide berth or slow down.", "correct": true, "explanation": "Maintain a wide lateral safety margin, or slow down (徐行) if sufficient clearance is unavailable."},
+        {"id": 50, "lesson": "Topic: Pedestrians, Safety Zones & Streetcars", "question": "When driving past a safety zone, you must slow down even if there are no pedestrians present.", "correct": false, "explanation": "Slowing down is required only when pedestrians are present in or near the safety zone."},
+        {"id": 51, "lesson": "Topic: Pedestrians, Safety Zones & Streetcars", "question": "When approaching from the rear of a streetcar stopped at a streetcar stop, and there is a safety zone, you can just slow down even if there are passengers getting on and off.", "correct": true, "explanation": "When a safety zone platform is present, passing vehicles may proceed slowly (徐行) as passengers board or alight."},
+        {"id": 52, "lesson": "Topic: Pedestrians, Safety Zones & Streetcars", "question": "When passing alongside a vehicle stopped at a pedestrian crossing, you must watch out for pedestrians and slow down.", "correct": false, "explanation": "Drivers must bring the vehicle to an absolute complete stop before passing a vehicle stopped at a crosswalk."},
+        {"id": 53, "lesson": "Topic: Protecting Children & Marked Vehicles", "question": "Children can become absorbed in the object of their attention and suddenly dash into the road, so when you see a child, you must be especially careful in your driving.", "correct": true, "explanation": "Children dart out unexpectedly; slow down or stop to protect them."},
+        {"id": 54, "lesson": "Topic: Protecting Children & Marked Vehicles", "question": "You must not overtake or pass a vehicle that displays a novice driver sign or senior driver sign.", "correct": false, "explanation": "Overtaking or passing them normally is permitted; cutting in front of them or crowding them dangerously is prohibited."},
+        {"id": 55, "lesson": "Topic: Signaling Rules & Distance", "question": "When intending to change lanes, check your position first, then signal.", "correct": true, "explanation": "Verify safety in mirrors and blind spots first, then activate the turn signal."},
+        {"id": 56, "lesson": "Topic: Signaling Rules & Distance", "question": "When intending to turn left or right, signal three seconds before attempting the action.", "correct": false, "explanation": "Turn signals for left or right turns must be initiated 30 meters before the turn (3 seconds is for lane changes)."},
+        {"id": 57, "lesson": "Topic: Signaling Rules & Distance", "question": "When seen from behind, bending the left arm upward 90 degrees is the same as operating the right direction indicator.", "correct": true, "explanation": "Bending the left arm upward at 90 degrees signals a right turn."},
+        {"id": 58, "lesson": "Topic: Signaling Rules & Distance", "question": "When making a left or right turn, for example, you must continue to signal until the action has been completed.", "correct": true, "explanation": "Signaling must be kept active throughout the entire maneuver and canceled immediately after completion."},
+        {"id": 59, "lesson": "Topic: Horn Use & Abuse", "question": "In places where the 'Sound Horn' sign is found, you must sound your horn.", "correct": true, "explanation": "The 'Sound Horn' regulatory sign mandates sounding the vehicle's horn."},
+        {"id": 60, "lesson": "Topic: Horn Use & Abuse", "question": "Even if the area is not marked by sounding zone signs, if visibility at an intersection is poor, you must sound your horn.", "correct": false, "explanation": "Horns may only be sounded where designated by signs or to avoid imminent danger. Slow down instead."},
+        {"id": 61, "lesson": "Topic: Yellow Lines & Emergency Clearance", "question": "When vehicular lanes are demarcated by a yellow line, you cannot change lanes by crossing the line even if you need to make a right or left turn.", "correct": true, "explanation": "Crossing a solid yellow lane line is prohibited even to position for a turn."},
+        {"id": 62, "lesson": "Topic: Yellow Lines & Emergency Clearance", "question": "Even if a vehicular lane is demarcated by a yellow line, you can cross it to change lanes if moving aside to allow an emergency vehicle to pass.", "correct": true, "explanation": "Yielding to approaching emergency vehicles is an authorized exception to yellow lines."},
+        {"id": 63, "lesson": "Topic: Yellow Lines & Emergency Clearance", "question": "If you see 'No U-Turn' and 'No Vehicle Crossing' signs together, reversing is not permitted in that zone.", "correct": false, "explanation": "Prohibiting U-turns and vehicle crossings does not prohibit reversing."},
+        {"id": 64, "lesson": "Topic: Overtaking Prohibitions", "question": "When the vehicle in front of you is attempting to overtake an automobile, you are not allowed to start overtaking.", "correct": true, "explanation": "Double overtaking of automobiles is extremely hazardous and strictly prohibited."},
+        {"id": 65, "lesson": "Topic: Overtaking Prohibitions", "question": "Even in places where overtaking is prohibited, overtaking a general moped is permitted.", "correct": false, "explanation": "In designated no-overtaking zones, overtaking mopeds is also prohibited."},
+        {"id": 66, "lesson": "Topic: Overtaking Prohibitions", "question": "On roads where the 'No Overtaking' sign (追越し禁止) is displayed, even if you do not need to use the right-hand part of the road to pass, you must not change lanes or move alongside an automobile or general moped in order to overtake it.", "correct": true, "explanation": "The auxiliary text '追越し禁止' bans all overtaking entirely, even within the lane."},
+        {"id": 67, "lesson": "Topic: Overtaking Prohibitions", "question": "Overtaking is permitted on curves when you can see far enough ahead.", "correct": false, "explanation": "Curves and bends are strictly prohibited overtaking zones regardless of visibility."},
+        {"id": 68, "lesson": "Topic: Speed Limits & Being Overtaken", "question": "When overtaking, going slightly over the speed limit is something unavoidable.", "correct": false, "explanation": "Exceeding the maximum speed limit is never permitted, even while overtaking."},
+        {"id": 69, "lesson": "Topic: Speed Limits & Being Overtaken", "question": "When a vehicle is being overtaken, it is not required to give way, even if there is not enough room.", "correct": false, "explanation": "If space is tight, the vehicle being overtaken must yield to the left and avoid accelerating."},
+        {"id": 70, "lesson": "Topic: Oncoming Traffic & Obstacles", "question": "When passing oncoming traffic, it is necessary to keep a safe passing clearance.", "correct": true, "explanation": "Drivers must maintain safe lateral distance when passing oncoming vehicles."},
+        {"id": 71, "lesson": "Topic: Oncoming Traffic & Obstacles", "question": "In places where there is an obstacle on the road ahead, the first vehicle to reach the obstacle has the right of way.", "correct": false, "explanation": "The vehicle facing the obstacle must slow down or stop to yield right of way to oncoming traffic."},
+        {"id": 72, "lesson": "Topic: License Administration & Novice Period", "question": "When there are changes to personal information such as legal residence, address, or name, it is permissible to report the change to your local public safety commission upon the next license renewal.", "correct": false, "explanation": "Changes to name, domicile, or address must be reported to the Public Safety Commission immediately."},
+        {"id": 73, "lesson": "Topic: License Administration & Novice Period", "question": "A license may be renewed two months prior to the end of its term of validity.", "correct": true, "explanation": "Under standard license renewal window rules, renewal opens ahead of the expiration period."},
+        {"id": 74, "lesson": "Topic: License Administration & Novice Period", "question": "Prior to being issued a license, if you commit a traffic violation or cause an accident, you may not be able to receive the license or issuance of the license may be withheld for a certain period of time.", "correct": true, "explanation": "Pre-licensing violations can lead to denial or withholding of the driver's license."},
+        {"id": 75, "lesson": "Topic: License Administration & Novice Period", "question": "If you have committed a traffic violation during the novice-driver term and have received a notice that requires you to take a novice-driver course but you do not take the course, you will have to take the examination again.", "correct": true, "explanation": "Failure to attend the required novice driver's course results in a re-examination requirement."},
+        {"id": 76, "lesson": "Topic: Automatic & Autonomous Vehicles", "question": "Because vehicles with automatic transmissions are less dangerous than those with manual transmissions, drivers can pay less attention to driving as long as they understand the basics of AT operation.", "correct": false, "explanation": "AT vehicles require vigilance against unintended creeping and sudden acceleration hazards."},
+        {"id": 77, "lesson": "Topic: Automatic & Autonomous Vehicles", "question": "Putting an automatic transmission vehicle in neutral while traveling downhill is a way to save fuel.", "correct": false, "explanation": "Coasting in neutral downhill eliminates engine braking, overheating foot brakes and creating vapor lock."},
+        {"id": 78, "lesson": "Topic: Automatic & Autonomous Vehicles", "question": "Because automatic transmission two-wheeled vehicles do not have a clutch, there is a danger of sudden acceleration if the throttle is turned too quickly.", "correct": true, "explanation": "Abrupt throttle twist on clutchless AT bikes leads to sudden jack-rabbit starts."},
+        {"id": 79, "lesson": "Topic: Automatic & Autonomous Vehicles", "question": "A driver using the automatic operation device may take a nap for a short period of time while driving.", "correct": false, "explanation": "Drivers must remain awake and prepared to take over vehicle control immediately if prompted."}
       ]
     };
 
@@ -1200,7 +1200,7 @@
               {text: "I don't think any of the children will dash out into the street because there is an adult with them, so I'll keep driving at this speed.", correct: false},
               {text: "There might be children crossing in front of the kindergarten bus, so I'll sound my horn and keep driving.", correct: false}
             ],
-            explanation: "Official Answer: 1. False | 2. False | 3. False. You must slow down (徐行) and pass carefully in case children dart out from behind or in front of the bus; never honk or maintain 40 km/h."
+            explanation: "Correct Answer: 1. False | 2. False | 3. False. You must slow down (徐行) and pass carefully in case children dart out from behind or in front of the bus; never honk or maintain 40 km/h."
           },
           {
             id: 92,
@@ -1210,7 +1210,7 @@
               {text: "The moped might move in front of my vehicle, so I'll follow it until we pass beside the parked vehicle.", correct: true},
               {text: "There don't seem to be any oncoming vehicles, so I'll accelerate and overtake the moped and the parked vehicle in one move.", correct: false}
             ],
-            explanation: "Official Answer: 1. False | 2. True | 3. False. Expect the moped to swing right around the parked truck; slow down and follow safely rather than overtaking both at once."
+            explanation: "Correct Answer: 1. False | 2. True | 3. False. Expect the moped to swing right around the parked truck; slow down and follow safely rather than overtaking both at once."
           },
           {
             id: 93,
@@ -1220,7 +1220,7 @@
               {text: "I'll reduce my speed so that I won't splash the pedestrians with water or mud when I pass them.", correct: true},
               {text: "The children on the right are playing and might dash out in front of my vehicle, so I'll drive at a speed at which I can stop at any time.", correct: true}
             ],
-            explanation: "Official Answer: 1. True | 2. True | 3. True. All three statements describe proper defensive driving in rain around pedestrians and playing children."
+            explanation: "Correct Answer: 1. True | 2. True | 3. True. All three statements describe proper defensive driving in rain around pedestrians and playing children."
           },
           {
             id: 94,
@@ -1230,7 +1230,7 @@
               {text: "The surface of the wet steel plates is extremely slippery, so I'll reduce my speed in advance and maintain the distance between my vehicle and the vehicle ahead so that I won't have to brake suddenly.", correct: true},
               {text: "Rain impedes visibility, making it difficult to see the conditions ahead, so I'll drive up close to the vehicle in front of me.", correct: false}
             ],
-            explanation: "Official Answer: 1. True | 2. True | 3. False. Wet steel plates are extremely slick; slow down and increase following distance rather than tailgating."
+            explanation: "Correct Answer: 1. True | 2. True | 3. False. Wet steel plates are extremely slick; slow down and increase following distance rather than tailgating."
           },
           {
             id: 95,
@@ -1240,7 +1240,7 @@
               {text: "I think the vehicle ahead is having a malfunction and will pull over to the left to stop, so I'll quickly change lanes into the overtaking lane.", correct: false},
               {text: "If I apply the brakes suddenly I might be hit by the vehicle behind me, so to warn the driver I'll turn on my hazard lights and apply the brake with several separate presses of the brake pedal.", correct: true}
             ],
-            explanation: "Official Answer: 1. False | 2. False | 3. True. Hazard lights on an expressway signal congestion ahead; turn on your hazard lights and pump the brakes gently to warn cars behind."
+            explanation: "Correct Answer: 1. False | 2. False | 3. True. Hazard lights on an expressway signal congestion ahead; turn on your hazard lights and pump the brakes gently to warn cars behind."
           }
         ]
       },
@@ -1346,7 +1346,7 @@
               {text: "If I stop suddenly I might be hit by the vehicle behind me, so to warn the driver I'll apply the brake with several separate presses of the brake pedal.", correct: true},
               {text: "The bicycle is still far away and I think I can complete the left turn before it gets near, so I'll hurry and turn left.", correct: false}
             ],
-            explanation: "Official Answer: 1. True | 2. True | 3. False. Tap the brakes to warn the trailing car and stop before the crosswalk in case the cyclist rushes across."
+            explanation: "Correct Answer: 1. True | 2. True | 3. False. Tap the brakes to warn the trailing car and stop before the crosswalk in case the cyclist rushes across."
           },
           {
             id: 92,
@@ -1356,7 +1356,7 @@
               {text: "The child might dash out in front of my vehicle, so I'll sound my horn and keep driving.", correct: false},
               {text: "It would be better to pass the oncoming vehicle before passing the pedestrians, so I'll reduce my speed, move to the left, and stop.", correct: true}
             ],
-            explanation: "Official Answer: 1. False | 2. False | 3. True. Stop on the left before the pedestrians to let the oncoming vehicle pass first."
+            explanation: "Correct Answer: 1. False | 2. False | 3. True. Stop on the left before the pedestrians to let the oncoming vehicle pass first."
           },
           {
             id: 93,
@@ -1366,7 +1366,7 @@
               {text: "It would be dangerous to pass the bicycle and the children at the same time, so while I have the chance I'll accelerate and overtake the bicycle.", correct: false},
               {text: "If I keep driving as I am now I won't be able to respond to any sudden movements of the cyclist or children, so I'll reduce my speed and maintain a distance behind the bicycle until I pass the children.", correct: true}
             ],
-            explanation: "Official Answer: 1. True | 2. False | 3. True. Slow down and follow behind the cyclist until passing the children so you handle one hazard at a time."
+            explanation: "Correct Answer: 1. True | 2. False | 3. True. Slow down and follow behind the cyclist until passing the children so you handle one hazard at a time."
           },
           {
             id: 94,
@@ -1376,7 +1376,7 @@
               {text: "The vehicle ahead will turn left immediately, so I'll keep driving at this speed.", correct: false},
               {text: "Even after the vehicle ahead turns left its cargo might remain in my lane, so I'll reduce my speed and maintain vehicle distance.", correct: true}
             ],
-            explanation: "Official Answer: 1. False | 2. False | 3. True. Long rear overhangs swing out into your lane during turns; slow down and keep back."
+            explanation: "Correct Answer: 1. False | 2. False | 3. True. Long rear overhangs swing out into your lane during turns; slow down and keep back."
           },
           {
             id: 95,
@@ -1386,7 +1386,7 @@
               {text: "Where other vehicles have passed the snow is packed and slippery, so I'll drive where the soft snow has accumulated.", correct: false},
               {text: "My vehicle has studless tires and tire chains, so I'll drive just as I would in regular road conditions.", correct: false}
             ],
-            explanation: "Official Answer: 1. False | 2. False | 3. False. Stay in the ruts made by previous cars rather than soft snow or soft shoulders, and drive slowly even with chains/studless tires."
+            explanation: "Correct Answer: 1. False | 2. False | 3. False. Stay in the ruts made by previous cars rather than soft snow or soft shoulders, and drive slowly even with chains/studless tires."
           }
         ]
       },
@@ -1492,7 +1492,7 @@
               {text: "If I reduce speed suddenly in the main through lane, I might be rear-ended by the vehicle following me, so I'll enter the decelerating lane and then gradually reduce speed.", correct: true},
               {text: "After entering the decelerating lane, I won't rely on instinct but rather will check the speedometer as I reduce speed to ensure I am doing it correctly.", correct: true}
             ],
-            explanation: "Official Answer: 1. False | 2. True | 3. True. Enter the deceleration lane before braking hard, and verify your speed on the speedometer."
+            explanation: "Correct Answer: 1. False | 2. True | 3. True. Enter the deceleration lane before braking hard, and verify your speed on the speedometer."
           },
           {
             id: 92,
@@ -1502,7 +1502,7 @@
               {text: "An oncoming vehicle might cross over the center line, so I'll sound my horn to warn any approaching drivers and continue traveling at this speed.", correct: false},
               {text: "The view is limited and I can't see around the curve, so I'll reduce speed and travel near the left of the road.", correct: true}
             ],
-            explanation: "Official Answer: 1. False | 2. False | 3. True. Slow down before the curve and keep to the left edge."
+            explanation: "Correct Answer: 1. False | 2. False | 3. True. Slow down before the curve and keep to the left edge."
           },
           {
             id: 93,
@@ -1512,7 +1512,7 @@
               {text: "The moped might approach the four-wheeled vehicle turning left and move to the right of it, so I'll reduce speed and watch how it moves.", correct: true},
               {text: "I think if the four-wheeled vehicle stops the moped will stop behind it, so I'll move to the right and turn right.", correct: false}
             ],
-            explanation: "Official Answer: 1. False | 2. True | 3. False. Expect the moped to swerve right around the red car waiting for pedestrians."
+            explanation: "Correct Answer: 1. False | 2. True | 3. False. Expect the moped to swerve right around the red car waiting for pedestrians."
           },
           {
             id: 94,
@@ -1522,7 +1522,7 @@
               {text: "When the bicycle gets near the pedestrians it might move onto the roadway, so I'll move into the lane of oncoming traffic and proceed.", correct: false},
               {text: "I'll sound my horn to warn the bicycle not to move into the roadway and keep driving just as I am now.", correct: false}
             ],
-            explanation: "Official Answer: 1. True | 2. False | 3. False. Slow down and watch out in case the cyclist drops onto the roadway to pass the pedestrians."
+            explanation: "Correct Answer: 1. True | 2. False | 3. False. Slow down and watch out in case the cyclist drops onto the roadway to pass the pedestrians."
           },
           {
             id: 95,
@@ -1532,7 +1532,7 @@
               {text: "I don't see any oncoming vehicles and there isn't anything particularly dangerous, so I'll keep driving at this speed.", correct: false},
               {text: "I might slip on the bridge, so I'll reduce speed and avoid braking or swerving suddenly.", correct: true}
             ],
-            explanation: "Official Answer: 1. True | 2. False | 3. True. Bridge surfaces freeze first; decelerate smoothly beforehand and avoid sudden inputs."
+            explanation: "Correct Answer: 1. True | 2. False | 3. True. Bridge surfaces freeze first; decelerate smoothly beforehand and avoid sudden inputs."
           }
         ]
       },
@@ -1638,7 +1638,7 @@
               {text: "If the vehicle approaching from the right comes out it could be dangerous, so I'll switch my headlights up and down several times to warn the other driver that my vehicle is getting near and reduce speed.", correct: true},
               {text: "The vehicle approaching from the right might come out without noticing my vehicle, so I'll drive at a speed at which I can stop at any time.", correct: true}
             ],
-            explanation: "Official Answer: 1. True | 2. True | 3. True. Even when you have priority over traffic from the right, reduce speed and alert the other driver defensively."
+            explanation: "Correct Answer: 1. True | 2. True | 3. True. Even when you have priority over traffic from the right, reduce speed and alert the other driver defensively."
           },
           {
             id: 92,
@@ -1648,7 +1648,7 @@
               {text: "The door of the truck might open suddenly, so I'll leave sufficient space to its side and proceed at a speed at which I can stop at any time, and after I pass it, I'll come to a stop before proceeding in front of it.", correct: true},
               {text: "I want to pass by the side of the truck while there are no oncoming vehicles, so I'll accelerate and proceed.", correct: false}
             ],
-            explanation: "Official Answer: 1. True | 2. True | 3. False. Leave clearance around the parked truck for opening doors, and stop before the crosswalk ahead of it."
+            explanation: "Correct Answer: 1. True | 2. True | 3. False. Leave clearance around the parked truck for opening doors, and stop before the crosswalk ahead of it."
           },
           {
             id: 93,
@@ -1658,7 +1658,7 @@
               {text: "A vehicle is approaching from behind in the main through lane, so I'll adjust my speed so that I can merge behind it.", correct: true},
               {text: "There might be a vehicle in the blind spot of my mirror, so I'll check for safety with my own eyes and then merge.", correct: true}
             ],
-            explanation: "Official Answer: 1. False | 2. True | 3. True. Accelerate smoothly, adjust speed to merge behind approaching main-lane traffic, and check your shoulder blind spot directly."
+            explanation: "Correct Answer: 1. False | 2. True | 3. True. Accelerate smoothly, adjust speed to merge behind approaching main-lane traffic, and check your shoulder blind spot directly."
           },
           {
             id: 94,
@@ -1668,7 +1668,7 @@
               {text: "There are pedestrians in the safety zone and I don't know whether they'll cross the road, so I'll proceed at a speed at which I can stop at any time.", correct: true},
               {text: "There are pedestrians in the safety zone, but it doesn't seem that they will cross the road, so I'll keep driving at this speed.", correct: false}
             ],
-            explanation: "Official Answer: 1. True | 2. True | 3. False. You must slow down (徐行) when passing a safety zone where pedestrians are present, and watch for pedestrians crossing to/from it."
+            explanation: "Correct Answer: 1. True | 2. True | 3. False. You must slow down (徐行) when passing a safety zone where pedestrians are present, and watch for pedestrians crossing to/from it."
           },
           {
             id: 95,
@@ -1678,7 +1678,7 @@
               {text: "I'll drive as closely as possible to the left side of the road to maintain the distance between my vehicle and the truck.", correct: false},
               {text: "The dust cloud won't have any particular effect on my vehicle, so I'll keep driving at this speed.", correct: false}
             ],
-            explanation: "Official Answer: 1. True | 2. False | 3. False. Reduce speed because dust clouds obscure visibility, and avoid hugging the left cliff edge which may crumble."
+            explanation: "Correct Answer: 1. True | 2. False | 3. False. Reduce speed because dust clouds obscure visibility, and avoid hugging the left cliff edge which may crumble."
           }
         ]
       }
@@ -1754,7 +1754,7 @@
         }));
         dpProblems = [];
         totalTimeSec = (testNum === 6) ? 45 * 60 : 30 * 60;
-        const label = (testNum === 6) ? 'Karimen Textbook Review (79 Qs)' : `Karimen Exam ${testNum}`;
+        const label = (testNum === 6) ? 'Karimen Comprehensive Review (79 Qs)' : `Karimen Exam ${testNum}`;
         document.getElementById('topNavTitle').textContent = label;
         document.getElementById('topNavSubtitle').textContent = `Learner's Permit • ${regQuestions.length} Questions • Passing: 90%`;
         document.getElementById('examTitle').textContent = label;
@@ -2036,7 +2036,7 @@
       document.getElementById('modalVerdictTitle').textContent = passed ? 'PASSED (合格)' : 'FAILED (不合格)';
       document.getElementById('modalVerdictTitle').style.color = passed ? 'var(--success)' : 'var(--danger)';
       document.getElementById('modalVerdictSub').textContent = passed
-        ? 'Congratulations! You met the 90-point official passing threshold.'
+        ? 'Congratulations! You met the 90-point required 90-point passing threshold.'
         : '90 points are required to pass. Filter by "Show Wrong Only" below to study every missed item.';
       document.getElementById('modalScoreVal').textContent = scoreDisplay;
       document.getElementById('modalScoreMax').textContent = maxDisplay;
