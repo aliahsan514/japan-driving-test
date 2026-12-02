@@ -532,8 +532,7 @@
       .score-grid { grid-template-columns: 1fr; text-align: center; }
       .header-content { padding: 10px 14px; }
       .timer-clock { font-size: 1.15rem; }
-    }
-  
+    }  
     .lang-bar {
       display: flex !important;
       align-items: center;
@@ -544,32 +543,26 @@
       margin: 0 auto;
       border-top: 1px solid rgba(51, 65, 85, 0.6);
     }
-    .lang-label {
-      font-size: 0.75rem;
-      color: var(--text-muted);
-      font-weight: 600;
-      margin-right: 4px;
-    }
+    .lang-label { font-size: 0.75rem; color: var(--text-muted); font-weight: 600; margin-right: 4px; }
     .lang-pill {
-      padding: 5px 11px;
-      font-size: 0.8rem;
-      font-weight: 700;
-      border-radius: 999px;
-      border: 1px solid var(--card-border);
-      background: #0f172a;
-      color: var(--text-main);
-      cursor: pointer;
+      padding: 5px 11px; font-size: 0.8rem; font-weight: 700; border-radius: 999px;
+      border: 1px solid var(--card-border); background: #0f172a; color: var(--text-main); cursor: pointer;
     }
-    .lang-pill:hover, .lang-pill.active-lang {
-      background: var(--primary);
-      color: #0f172a;
-      border-color: var(--primary);
+    .lang-pill:hover, .lang-pill.active-lang { background: var(--primary); color: #0f172a; border-color: var(--primary); }
+    .goog-te-banner-frame, .goog-te-balloon-frame, #goog-gt-tt { display: none !important; }
+    body { top: 0px !important; position: static !important; }
+    #google_translate_element { position: fixed; left: -9999px; top: -9999px; }
+
+    .q-figure-box {
+      margin: 12px 0 4px; padding: 12px; background: #0f172a;
+      border: 1px solid #334155; border-radius: 10px;
+      display: flex; justify-content: center; align-items: center;
     }
-    .goog-te-banner-frame.skiptranslate, .goog-te-gadget-icon, #goog-gt-tt, .goog-te-balloon-frame {
-      display: none !important;
-    }
-    body { top: 0px !important; }
-    .skiptranslate { display: none !important; }
+    .q-figure-box svg { max-width: 165px; max-height: 125px; width: auto; height: auto; display: block; }
+    .guide-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(135px, 1fr)); gap: 12px; margin-top: 14px; }
+    .guide-item { background: #0f172a; border: 1px solid #334155; border-radius: 10px; padding: 12px 8px; text-align: center; }
+    .guide-item svg { width: 64px; height: 64px; margin: 0 auto 8px; display: block; }
+    .guide-item-title { font-size: 0.78rem; font-weight: 700; color: #f8fafc; line-height: 1.3; }
   </style>
   <link rel="manifest" href="manifest.json">
   <meta name="theme-color" content="#0f172a">
@@ -598,7 +591,7 @@
     <div class="progress-bar-bg">
       <div id="progressBar" class="progress-bar-fill"></div>
     </div>
-      <div class="lang-bar notranslate">
+            <div class="lang-bar notranslate">
       <span class="lang-label">🌐 Language:</span>
       <button type="button" class="lang-pill active-lang" id="lang-en" onclick="changeAppLang('en')">English</button>
       <button type="button" class="lang-pill" id="lang-ur" onclick="changeAppLang('ur')">اردو</button>
@@ -606,7 +599,7 @@
       <button type="button" class="lang-pill" id="lang-ne" onclick="changeAppLang('ne')">नेपाली</button>
       <button type="button" class="lang-pill" id="lang-ja" onclick="changeAppLang('ja')">日本語</button>
     </div>
-    <div id="google_translate_element" style="display:none;"></div>
+    <div id="google_translate_element"></div>
   </header>
 
   <main>
@@ -675,8 +668,8 @@
         <div class="test-card" onclick="startExam('karimen', 6)" style="border-color: rgba(245, 158, 11, 0.45);">
           <div>
             <span class="test-badge special">Comprehensive Review</span>
-            <h3 class="test-title">Comprehensive Review Review (79 Qs)</h3>
-            <p class="test-desc">79 Questions • 45 Minutes. Comprehensive topic-by-topic review covering core traffic rules and road safety.</p>
+            <h3 class="test-title">Stage 1 Comprehensive Review (81 Qs)</h3>
+            <p class="test-desc">81 Questions • 45 Minutes. Comprehensive topic-by-topic review covering core traffic rules and road safety.</p>
           </div>
         </div>
       </div>
@@ -806,7 +799,7 @@
         {"id": 3, "question": "Overtaking generalized motorbikes (mopeds) is permitted, even where overtaking other vehicles is prohibited.", "correct": false, "explanation": "A vehicle must not overtake generalized motorbikes (mopeds) either where overtaking is prohibited."},
         {"id": 4, "question": "It is important for drivers not to be selfish, but to have a give-and-take spirit, to consider others, and respect pedestrians and/or other drivers.", "correct": true, "explanation": "This is an attitude required for a safe driver."},
         {"id": 5, "question": "When vehicular lanes are designated by a yellow line, vehicles must not cross the line, even when making a left or right turn.", "correct": true, "explanation": "A vehicle must not cross the yellow line unless there is road construction or when giving way to an emergency vehicle."},
-        {"id": 6, "question": "A circular red-bordered sign showing a car and motorcycle ('Closed to Motor Vehicles') designates a road that is closed to regular passenger vehicles, large motorbikes (heavy motorcycles) and ordinary motorbikes (ordinary motorbikes (ordinary motorbikes (regular motorcycles))) only.", "correct": false, "explanation": "The road is closed to both automobiles and generalized motorbikes (mopeds)."},
+        {"id": 6, "question": "A circular red-bordered sign showing a car and motorcycle ('Closed to Motor Vehicles') designates a road that is closed to regular passenger vehicles, large motorbikes (heavy motorcycles) and ordinary motorbikes (ordinary motorbikes (ordinary motorbikes (ordinary motorbikes (regular motorcycles)))) only.", "correct": false, "explanation": "The road is closed to both automobiles and generalized motorbikes (mopeds)."},
         {"id": 7, "question": "Drivers must not attempt to overtake when it will not be possible to re-enter the left-hand lane without obstructing the progress of the vehicle ahead.", "correct": true, "explanation": "Do not overtake unless sufficient clearance exists to re-enter safely."},
         {"id": 8, "question": "When traffic signal A facing your lane at an intersection is green, vehicles proceeding in the direction indicated by the arrow may execute a left turn even if cross-street traffic signal B is red.", "correct": true, "explanation": "Vehicles follow the traffic signal facing their direction of travel, not the cross-street signal."},
         {"id": 9, "question": "'Braking distance' means the distance from the point at which the driver detects danger to the point at which the driver depresses the brake pedal and the brakes start to operate.", "correct": false, "explanation": "That describes 'reaction distance' (free-running distance). Braking distance is from when brakes operate until the vehicle stops."},
@@ -898,7 +891,7 @@
         {"id": 43, "question": "A vehicle that has already executed a right turn at an intersection may continue to proceed even when the signal ahead turns red.", "correct": true, "explanation": "Vehicles that entered and completed their turn inside the intersection may clear it even if the signal turns red."},
         {"id": 44, "question": "When changing to the left or right lane while proceeding in the same direction, a driver is not required to give a signal because that is not executing a left or right turn.", "correct": false, "explanation": "Lane changes require signaling approximately 3 seconds prior to the maneuver."},
         {"id": 45, "question": "In separated lanes where there are traffic signs for traffic directions, vehicles must proceed only in the directions designated by the signs.", "correct": true, "explanation": "Drivers must strictly obey directional lane assignments."},
-        {"id": 46, "question": "A person who obtains only a regular driver's license may not ride a large motorbike (heavy motorcycle) or a ordinary motorbike (ordinary motorbike (ordinary motorbike (regular motorcycle))).", "correct": true, "explanation": "A regular driver's license authorizes driving regular cars, generalized motorbikes (mopeds), and small special equipment only."},
+        {"id": 46, "question": "A person who obtains only a regular driver's license may not ride a large motorbike (heavy motorcycle) or a ordinary motorbike (ordinary motorbike (ordinary motorbike (ordinary motorbike (regular motorcycle)))).", "correct": true, "explanation": "A regular driver's license authorizes driving regular cars, generalized motorbikes (mopeds), and small special equipment only."},
         {"id": 47, "question": "If a driver obeys the traffic regulations, he or she might not cause a traffic accident, even if he or she does not consider others' situations.", "correct": false, "explanation": "Mechanical rule compliance without defensive awareness and empathy causes accidents."},
         {"id": 48, "question": "A driver must choose an appropriate vehicle speed according to the traffic or road conditions, climate or visibility, even when proceeding at a speed within the designated speed limit.", "correct": true, "explanation": "Driving at a safe, context-appropriate speed below the limit is required."},
         {"id": 49, "question": "Seatbelts can help a driver be in a suitable driving posture and lessen the driver's fatigue during driving.", "correct": true, "explanation": "Seatbelts stabilize posture, maintain control, and reduce driver fatigue."},
@@ -1101,7 +1094,7 @@
         {"id": 38, "lesson": "Topic: Railway Crossings", "question": "When proceeding through a railway crossing, you should not shift gears and you should stay close to the center and proceed without stopping.", "correct": true, "explanation": "Crossing in low gear without shifting prevents engine stalling on tracks."},
         {"id": 39, "lesson": "Topic: Railway Crossings", "question": "If you have stopped at a railway crossing to check if it is safe and the alarm begins to sound, you should proceed across quickly.", "correct": false, "explanation": "Never enter a railway crossing after the alarm starts sounding or the gate begins to lower."},
         {"id": 40, "lesson": "Topic: Speed Limits & Stopping Distance", "question": "The maximum permitted speed for regular trucks on general purpose roads with no speed limit indicated by signs or pavement markings is 50 kilometers per hour.", "correct": false, "explanation": "Statutory maximum speed on general roads for both regular passenger cars and trucks is 60 km/h."},
-        {"id": 41, "lesson": "Topic: Speed Limits & Stopping Distance", "question": "On general purpose roads with no speed limit indicated by signs or pavement markings the maximum permitted speed for large motorbikes (heavy motorcycles) is 60 kilometers per hour and that for ordinary motorbikes (ordinary motorbikes (ordinary motorbikes (regular motorcycles))) is 50 kilometers per hour.", "correct": false, "explanation": "Both large and ordinary motorbikes (ordinary motorbikes (ordinary motorbikes (regular motorcycles))) have a statutory general road limit of 60 km/h."},
+        {"id": 41, "lesson": "Topic: Speed Limits & Stopping Distance", "question": "On general purpose roads with no speed limit indicated by signs or pavement markings the maximum permitted speed for large motorbikes (heavy motorcycles) is 60 kilometers per hour and that for ordinary motorbikes (ordinary motorbikes (ordinary motorbikes (ordinary motorbikes (regular motorcycles)))) is 50 kilometers per hour.", "correct": false, "explanation": "Both large and ordinary motorbikes (ordinary motorbikes (ordinary motorbikes (ordinary motorbikes (regular motorcycles)))) have a statutory general road limit of 60 km/h."},
         {"id": 42, "lesson": "Topic: Speed Limits & Stopping Distance", "question": "On roads with the 50 km/h sign the maximum permitted speed for generalized motorbikes (mopeds) is 30 kilometers per hour.", "correct": true, "explanation": "Mopeds are legally capped at their statutory limit of 30 km/h under all circumstances."},
         {"id": 43, "lesson": "Topic: Speed Limits & Stopping Distance", "question": "The stopping distance increases if the driver is tired, if the road surface is wet from rain, or if the vehicle is carrying a heavy load.", "correct": true, "explanation": "Fatigue lengthens reaction distance; wet surfaces and heavy loads lengthen braking distance."},
         {"id": 44, "lesson": "Topic: Braking & Slowing Down", "question": "When braking, you should initially press down on the brake pedal as hard as you can.", "correct": false, "explanation": "Depress the brake pedal gently at first, then increase pressure to stop safely without skidding."},
@@ -1140,8 +1133,8 @@
         {"id": 77, "lesson": "Topic: Automatic & Autonomous Vehicles", "question": "Putting an automatic transmission vehicle in neutral while traveling downhill is a way to save fuel.", "correct": false, "explanation": "Coasting in neutral downhill eliminates engine braking, overheating foot brakes and creating vapor lock."},
         {"id": 78, "lesson": "Topic: Automatic & Autonomous Vehicles", "question": "Because automatic transmission two-wheeled vehicles do not have a clutch, there is a danger of sudden acceleration if the throttle is turned too quickly.", "correct": true, "explanation": "Abrupt throttle twist on clutchless AT bikes leads to sudden jack-rabbit starts."},
         {"id": 79, "lesson": "Topic: Automatic & Autonomous Vehicles", "question": "A driver using the automatic operation device may take a nap for a short period of time while driving.", "correct": false, "explanation": "Drivers must remain awake and prepared to take over vehicle control immediately if prompted."},
-        {"id": 80, "lesson": "Topic: License Categories & Vehicle Eligibility", "question": "A person who holds an ordinary motorbike (regular motorcycle) license is also permitted to ride a generalized motorbike (moped).", "correct": true, "explanation": "An ordinary motorbike (regular motorcycle) license automatically authorizes riding generalized motorbikes (mopeds), specified small motorbikes, and small special equipment."},
-        {"id": 81, "lesson": "Topic: License Categories & Vehicle Eligibility", "question": "A person who holds only a regular motor vehicle (car) license may ride an ordinary motorbike (regular motorcycle) on general roads.", "correct": false, "explanation": "A regular motor vehicle license only covers generalized motorbikes (mopeds) and small special equipment—not ordinary or large motorbikes."}
+        {"id": 80, "lesson": "Topic: License Categories & Vehicle Eligibility", "question": "A person who holds an ordinary motorbike (ordinary motorbike (regular motorcycle)) license is also permitted to ride a generalized motorbike (moped).", "correct": true, "explanation": "An ordinary motorbike (ordinary motorbike (regular motorcycle)) license automatically authorizes riding generalized motorbikes (mopeds), specified small motorbikes, and small special equipment."},
+        {"id": 81, "lesson": "Topic: License Categories & Vehicle Eligibility", "question": "A person who holds only a regular motor vehicle (car) license may ride an ordinary motorbike (ordinary motorbike (regular motorcycle)) on general roads.", "correct": false, "explanation": "A regular motor vehicle license only covers generalized motorbikes (mopeds) and small special equipment—not ordinary or large motorbikes."}
       ]
     };
 
@@ -1209,7 +1202,7 @@
           {id:59,q:"If the driver notices that the vehicle behind is attempting to overtake the driver's own vehicle, when intending to overtake the vehicle ahead and checking for safety, he or she should give up the attempt to overtake the vehicle ahead.",a:true,e:"Never pull out to overtake if a trailing vehicle has already initiated an overtaking pass on you."},
           {id:60,q:"The yellow diamond warning sign depicting a leaping deer indicates that there is a danger of animals appearing suddenly on the road.",a:true,e:"Warns drivers of wild animals crossing."},
           {id:61,q:"If drivers feel even slightly sleepy while driving at night, they should stop the vehicle in a safe location and take a nap or rest for a short time, resuming driving after they feel refreshed.",a:true,e:"Pull over and nap/rest immediately when drowsy."},
-          {id:62,q:"On roads where there is a 'Closed to Two-Wheeled Vehicles' sign (二輪通行止め), large-size and ordinary motorbikes (ordinary motorbikes (ordinary motorbikes (regular motorcycles))) may not proceed, but generalized motorbikes (mopeds) may proceed.",a:false,e:"This sign prohibits ALL two-wheeled motor vehicles, including motorcycles and generalized motorbikes (mopeds)."},
+          {id:62,q:"On roads where there is a 'Closed to Two-Wheeled Vehicles' sign (二輪通行止め), large-size and ordinary motorbikes (ordinary motorbikes (ordinary motorbikes (ordinary motorbikes (regular motorcycles)))) may not proceed, but generalized motorbikes (mopeds) may proceed.",a:false,e:"This sign prohibits ALL two-wheeled motor vehicles, including motorcycles and generalized motorbikes (mopeds)."},
           {id:63,q:"If unavoidably forced to park on an expressway due to a breakdown, the driver (and any passengers) should leave the vehicle and move to a safe location after completing the necessary measures to prevent danger.",a:true,e:"Never remain inside a stopped car on an expressway; evacuate behind the guardrail."},
           {id:64,q:"Where there is a 'Bus Exclusive' (バス専用) signboard on a traffic signal, only buses may follow the traffic signal indicated by the signboard.",a:true,e:"The signal controls buses exclusively."},
           {id:65,q:"When a vehicle attempts to overtake the vehicle ahead, the vehicle ahead may not notice and begin to change to the right lane. If the driver of the overtaking vehicle senses danger, he or she may sound the horn.",a:true,e:"Sounding the horn is allowed when necessary to prevent an imminent collision."},
@@ -1354,7 +1347,7 @@
           {id:58,q:"Where there is a 'Passage on Track Permitted' sign, only regular motor vehicles are allowed to drive on streetcar tracks.",a:false,e:"All automobiles are permitted to drive on the tracks."},
           {id:59,q:"Parking is prohibited within 3 meters of the entrance to a garage, but the owner of the garage or related persons may park in front of a garage.",a:false,e:"Even the garage owner is barred from parking on the road within 3 m of the entrance."},
           {id:60,q:"Two-wheeled vehicles are often overlooked by the drivers of four-wheeled vehicles, so when riding a two-wheeled vehicle, wear bright colored clothes and a helmet that are highly visible.",a:true,e:"Bright gear increases rider conspicuity."},
-          {id:61,q:"On a road where there is a 'Closed to Light Motorcycles & Mopeds' sign (小二輪通行止め), generalized motorbikes (mopeds) may not proceed but large or ordinary motorbikes (ordinary motorbikes (ordinary motorbikes (regular motorcycles))) may proceed regardless of engine displacement.",a:false,e:"Ordinary motorbikes (ordinary motorbikes (ordinary motorbikes (regular motorcycles))) up to 125 cc (small-size ordinary motorbikes (ordinary motorbikes (ordinary motorbikes (regular motorcycles)))) are also barred."},
+          {id:61,q:"On a road where there is a 'Closed to Light Motorcycles & Mopeds' sign (小二輪通行止め), generalized motorbikes (mopeds) may not proceed but large or ordinary motorbikes (ordinary motorbikes (ordinary motorbikes (ordinary motorbikes (regular motorcycles)))) may proceed regardless of engine displacement.",a:false,e:"Ordinary motorbikes (ordinary motorbikes (ordinary motorbikes (ordinary motorbikes (regular motorcycles)))) up to 125 cc (small-size ordinary motorbikes (ordinary motorbikes (ordinary motorbikes (ordinary motorbikes (regular motorcycles))))) are also barred."},
           {id:62,q:"When overtaking a streetcar on a road where there are rails in the center, vehicles must pass on the right side.",a:false,e:"Pass streetcars on the LEFT side when rails are in the center."},
           {id:63,q:"A driver's license may be renewed within the period of time; starting two months prior to the birthday that is prior to the expiration date of the term of validity, up to the expiration date itself.",a:false,e:"Renewal window is 1 month before to 1 month after the birthday prior to expiration."},
           {id:64,q:"When the left half of a road is 6 meters wide with a solid white centerline, vehicle A may cross to the right to a minimum extent and overtake vehicle B.",a:false,e:"Crossing a solid white centerline to overtake is permitted only when the left half is LESS than 6 meters wide."},
@@ -1519,7 +1512,7 @@
           {id:77,q:"On curves in mountain roads or similar, it is necessary while driving to anticipate that oncoming vehicles may cross the centerline.",a:true,e:"Expect oncoming cars to swing wide on mountain curves."},
           {id:78,q:"If a traffic accident occurs, the driver should move the vehicle to a safe place out of the way and turn off the engine to prevent interference with other traffic so that no follow-on accidents occur.",a:true,e:"Prevent secondary collisions."},
           {id:79,q:"If vehicles are traveling in a group, they must not engage in behavior that presents a danger to others or disturbs them, such as zigzagging or cutting off other vehicles.",a:true,e:"Group reckless driving is strictly prohibited."},
-          {id:80,q:"There is no difference between points to note when riding double on a large motorbike (heavy motorcycle), ordinary motorbike (ordinary motorbike (ordinary motorbike (regular motorcycle))), or when riding single.",a:false,e:"Two-up riding affects balance, braking distance, and cornering."},
+          {id:80,q:"There is no difference between points to note when riding double on a large motorbike (heavy motorcycle), ordinary motorbike (ordinary motorbike (ordinary motorbike (ordinary motorbike (regular motorcycle)))), or when riding single.",a:false,e:"Two-up riding affects balance, braking distance, and cornering."},
           {id:81,q:"Operating a two-wheeled vehicle requires the skills of maintaining stability with one's body while driving and not losing stability when stopping, which differ from the skills required for driving four-wheeled vehicles.",a:true,e:"Two-wheeled vehicles rely on rider balance."},
           {id:82,q:"When driving on snow-covered roads, etc., a vehicle may slip or slide even when it is equipped with tire chains or snow tires, so it should maintain a sufficient vehicle distance, reduce its speed, and absolutely avoid sudden braking or swerving.",a:true,e:"Chains/snow tires do not eliminate skidding risks."},
           {id:83,q:"A driver approaching a pedestrian crossing where another vehicle is stopped immediately before it may slow down and proceed if he or she does not see any pedestrians attempting to cross.",a:false,e:"Must come to a COMPLETE STOP before passing a vehicle stopped at a crosswalk."},
@@ -1593,7 +1586,7 @@
           {id:5,q:"When the road surface is dry, drivers of two-wheeled vehicles should apply the rear wheel brakes rather forcefully, but when it is slippery, they should apply the front wheel brakes rather forcefully.",a:false,e:"On DRY pavement apply more front brake; on SLIPPERY pavement apply more rear brake."},
           {id:6,q:"Where there is a side strip marked with a single continuous white line, light vehicles may not proceed.",a:false,e:"Light vehicles (bicycles) MAY proceed on a single-white-line side strip (only double white lines bar bicycles)."},
           {id:7,q:"One may dismount from a two-wheeled vehicle and push it along while walking on a sidewalk or pedestrian crossing even with the engine running.",a:false,e:"A dismounted rider is treated as a pedestrian only when the engine is turned OFF (and not towing or fitted with a sidecar)."},
-          {id:8,q:"Suddenly swerving from the left lane into the right-turn lane is extremely dangerous, so when drivers of large-size or ordinary motorbikes (ordinary motorbikes (ordinary motorbikes (regular motorcycles))) change lanes in order to turn right on a wide street, they should move to the right-turn lane gradually and sufficiently in advance of the intersection.",a:true,e:"Merge into the right-turn lane early and gradually."},
+          {id:8,q:"Suddenly swerving from the left lane into the right-turn lane is extremely dangerous, so when drivers of large-size or ordinary motorbikes (ordinary motorbikes (ordinary motorbikes (ordinary motorbikes (regular motorcycles)))) change lanes in order to turn right on a wide street, they should move to the right-turn lane gradually and sufficiently in advance of the intersection.",a:true,e:"Merge into the right-turn lane early and gradually."},
           {id:9,q:"When planning to drive on an expressway, drivers should pay particular attention to prior inspections to ensure that they are not forced to stop on the expressway due to insufficient fuel or coolant, low engine oil, etc.",a:true,e:"Running out of fuel/coolant/oil on an expressway is a traffic violation and major hazard."},
           {id:10,q:"The 'maximum speed limit' traffic sign is a regulatory sign and the 'no stopping zone' pavement marking is a designation marking.",a:false,e:"The 'No Stopping Zone' marking is a REGULATORY marking, not a designation marking."},
           {id:11,q:"To start the engine of an automatic transmission vehicle, the driver should engage the handbrake, check that the gear shift is in the P position, and depress the brake pedal.",a:true,e:"Proper AT engine starting procedure."},
@@ -1607,7 +1600,7 @@
           {id:19,q:"If a four-wheeled vehicle's engine stalls or won't start inside a railway crossing, intersection, or similar, the driver should move the vehicle by shifting to a low gear and using the starter motor without depressing the clutch pedal as an emergency measure. (This does not apply to automatic transmission vehicles or manual transmission vehicles equipped with a clutch start switch.)",a:true,e:"Standard manual transmission emergency starter-motor evacuation procedure."},
           {id:20,q:"The 'Center Line' (中央線) sign indicates the centerline, which is not necessarily located in the physical center of the road.",a:true,e:"Centerlines can be offset."},
           {id:21,q:"If a traffic accident occurs, regardless of the cause, a driver should first stop the vehicle, assist anyone who is injured, and take appropriate measures to prevent follow-on accidents.",a:true,e:"Mandatory duties at an accident scene."},
-          {id:22,q:"People who have held a ordinary motorbike (ordinary motorbike (ordinary motorbike (regular motorcycle))) license for less than one year must not drive a ordinary motorbike (ordinary motorbike (ordinary motorbike (regular motorcycle))) while carrying a second passenger.",a:true,e:"1 year of license experience is required for tandem riding on general roads (3 years and age 20+ for expressways)."},
+          {id:22,q:"People who have held a ordinary motorbike (ordinary motorbike (ordinary motorbike (ordinary motorbike (regular motorcycle)))) license for less than one year must not drive a ordinary motorbike (ordinary motorbike (ordinary motorbike (ordinary motorbike (regular motorcycle)))) while carrying a second passenger.",a:true,e:"1 year of license experience is required for tandem riding on general roads (3 years and age 20+ for expressways)."},
           {id:23,q:"To calculate the seating capacity of an automobile, count two children under 12 years of age as one adult.",a:false,e:"THREE children under 12 years of age are counted as TWO adults."},
           {id:24,q:"Drivers cannot drive safely if they do not have a reliable awareness of information about road and traffic conditions. Most information can be obtained through observation, so sight is the most important of all human senses when driving.",a:true,e:"Over 90% of driving information is visual."},
           {id:25,q:"If an emergency vehicle is approaching a location other than near an intersection and a driver yields the road by moving to the left side of the road, it is not absolutely necessary for the driver to come to a stop (except for on one-way streets).",a:true,e:"Away from intersections, moving left to yield suffices without requiring a complete stop."},
@@ -1658,7 +1651,7 @@
           {id:70,q:"On a road where there is a 40 km/h speed limit sign, regular passenger vehicles and large-size trucks must not drive at a speed exceeding 40 km/h.",a:true,e:"All vehicles must obey the posted 40 km/h limit (generalized motorbikes (mopeds) remain capped at 30 km/h)."},
           {id:71,q:"Even if there is danger of a head-on collision, vehicles must not leave the road.",a:false,e:"Do not hesitate to leave the roadway if safe to do so to avoid a head-on collision."},
           {id:72,q:"When stopping or parking on a road when there is neither a sidewalk nor a side strip, vehicles must leave 0.5 meters or more of space on the left side of the vehicle for pedestrians to pass through.",a:false,e:"Where there is no sidewalk or side strip, park flush along the LEFT EDGE of the road (leaving open clearance on the right)."},
-          {id:73,q:"When riding a large-size or ordinary motorbike (ordinary motorbike (ordinary motorbike (regular motorcycle))), drivers should place the arch of their foot on the step, keep the soles of their feet roughly flat, point their toes straight forward, and press their knees against the fuel tank.",a:true,e:"Proper motorcycle riding posture."},
+          {id:73,q:"When riding a large-size or ordinary motorbike (ordinary motorbike (ordinary motorbike (ordinary motorbike (regular motorcycle)))), drivers should place the arch of their foot on the step, keep the soles of their feet roughly flat, point their toes straight forward, and press their knees against the fuel tank.",a:true,e:"Proper motorcycle riding posture."},
           {id:74,q:"The 'No Right Turn' sign with a truck auxiliary plate (積2t) prohibits right turns for large-size trucks, specified medium trucks, and special heavy equipment, so other vehicles may turn right.",a:false,e:"The auxiliary plate '積2t' applies to trucks with a maximum loading capacity of 2 tons or more."},
           {id:75,q:"When an emergency vehicle is entering or leaving the main through lane, other vehicles must not obstruct its progress.",a:true,e:"Yield to emergency vehicles merging into or exiting expressways."},
           {id:76,q:"Drinking alcohol causes one's sense of judgment and alertness to diminish and one's ability to drive deteriorates, so people must not drive after drinking alcohol, however little they drink.",a:true,e:"Zero tolerance for drunk driving."},
@@ -2139,42 +2132,182 @@
       });
     }
   </script>
+    <div id="visualGuideModal" class="modal-overlay hidden" onclick="if(event.target===this) closeVisualGuide()">
+    <div class="modal-box" style="max-width: 760px; max-height: 85vh; overflow-y: auto; text-align: left;">
+      <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:10px;">
+        <h2 style="font-size:1.25rem; font-weight:800; color:var(--primary);">🚦 Japanese Road Signs & Signals Visual Guide</h2>
+        <button type="button" onclick="closeVisualGuide()" class="btn btn-outline" style="padding:4px 10px;">✕ Close</button>
+      </div>
+      <div id="visualGuideContent" class="guide-grid"></div>
+    </div>
+  </div>
+
   <script>
+    function setTranslateCookie(val) {
+      document.cookie = "googtrans=" + val + "; path=/;";
+      document.cookie = "googtrans=" + val + "; path=/japan-driving-test/;";
+      if (location.hostname) {
+        document.cookie = "googtrans=" + val + "; path=/; domain=" + location.hostname + ";";
+        document.cookie = "googtrans=" + val + "; path=/; domain=." + location.hostname + ";";
+      }
+    }
+
+    function getActiveLangFromCookie() {
+      const m = document.cookie.match(/googtrans=\/en\/([a-z]{2})/);
+      return m ? m[1] : "en";
+    }
+
+    function highlightActiveLangPill() {
+      const cur = getActiveLangFromCookie();
+      document.querySelectorAll(".lang-pill").forEach(btn => btn.classList.remove("active-lang"));
+      const activeBtn = document.getElementById("lang-" + cur);
+      if (activeBtn) activeBtn.classList.add("active-lang");
+    }
+
+    window.addEventListener("DOMContentLoaded", highlightActiveLangPill);
+
     function googleTranslateElementInit() {
       new google.translate.TranslateElement({
         pageLanguage: "en",
         includedLanguages: "en,ur,hi,ne,ja",
         autoDisplay: false
       }, "google_translate_element");
+      highlightActiveLangPill();
     }
 
     function changeAppLang(langCode) {
-      document.querySelectorAll(".lang-pill").forEach(btn => btn.classList.remove("active-lang"));
-      const activeBtn = document.getElementById("lang-" + langCode);
-      if (activeBtn) activeBtn.classList.add("active-lang");
-
       if (langCode === "en") {
         document.cookie = "googtrans=; expires=Thu, 01 Jan 1970 00:00:00 UTC; path=/;";
-        document.cookie = "googtrans=; expires=Thu, 01 Jan 1970 00:00:00 UTC; path=/; domain=" + location.hostname + ";";
-        const combo = document.querySelector(".goog-te-combo");
-        if (combo) {
-          combo.value = "en";
-          combo.dispatchEvent(new Event("change"));
+        document.cookie = "googtrans=; expires=Thu, 01 Jan 1970 00:00:00 UTC; path=/japan-driving-test/;";
+        if (location.hostname) {
+          document.cookie = "googtrans=; expires=Thu, 01 Jan 1970 00:00:00 UTC; path=/; domain=" + location.hostname + ";";
+          document.cookie = "googtrans=; expires=Thu, 01 Jan 1970 00:00:00 UTC; path=/; domain=." + location.hostname + ";";
         }
-        setTimeout(() => location.reload(), 150);
+        location.reload();
         return;
       }
 
-      const trySwitch = () => {
-        const combo = document.querySelector(".goog-te-combo");
-        if (combo) {
-          combo.value = langCode;
-          combo.dispatchEvent(new Event("change"));
-        } else {
-          setTimeout(trySwitch, 250);
-        }
+      setTranslateCookie("/en/" + langCode);
+      highlightActiveLangPill();
+
+      const combo = document.querySelector(".goog-te-combo");
+      if (combo) {
+        combo.value = langCode;
+        combo.dispatchEvent(new Event("change", { bubbles: true }));
+      }
+      // Reload ensures full page + modal + dynamic test cards translate cleanly in Safari & Chrome
+      setTimeout(() => location.reload(), 120);
+    }
+
+    const SVG_FIGURES = {
+      ped_bike_cross: `<svg viewBox="0 0 120 120"><polygon points="60,8 112,108 8,108" fill="#2563eb" stroke="#ffffff" stroke-width="4"/><circle cx="52" cy="48" r="6" fill="#fff"/><path d="M44 62 L58 62 L64 82 M52 62 L46 84" stroke="#fff" stroke-width="5" stroke-linecap="round"/><circle cx="72" cy="84" r="9" fill="none" stroke="#fff" stroke-width="3"/><circle cx="92" cy="84" r="9" fill="none" stroke="#fff" stroke-width="3"/><path d="M72 84 L82 72 L92 84" stroke="#fff" stroke-width="3" fill="none"/></svg>`,
+      closed_vehicles: `<svg viewBox="0 0 120 120"><circle cx="60" cy="60" r="48" fill="#ffffff" stroke="#ef4444" stroke-width="14"/></svg>`,
+      no_entry: `<svg viewBox="0 0 120 120"><circle cx="60" cy="60" r="48" fill="#ef4444" stroke="#ffffff" stroke-width="4"/><rect x="24" y="50" width="72" height="20" rx="3" fill="#ffffff"/></svg>`,
+      stop_sign: `<svg viewBox="0 0 120 120"><polygon points="10,20 110,20 60,108" fill="#ef4444" stroke="#ffffff" stroke-width="5"/><text x="60" y="54" fill="#ffffff" font-size="18" font-weight="800" text-anchor="middle">止まれ</text></svg>`,
+      slow_down: `<svg viewBox="0 0 120 120"><polygon points="10,20 110,20 60,108" fill="#ffffff" stroke="#ef4444" stroke-width="10"/><text x="60" y="54" fill="#2563eb" font-size="18" font-weight="800" text-anchor="middle">徐行</text></svg>`,
+      no_uturn: `<svg viewBox="0 0 120 120"><circle cx="60" cy="60" r="48" fill="#ffffff" stroke="#ef4444" stroke-width="12"/><path d="M44 82 V50 A16 16 0 0 1 76 50 V76" fill="none" stroke="#1e293b" stroke-width="8" stroke-linecap="round"/><polygon points="76,84 66,70 86,70" fill="#1e293b"/><line x1="28" y1="28" x2="92" y2="92" stroke="#ef4444" stroke-width="11"/></svg>`,
+      no_crossing: `<svg viewBox="0 0 120 120"><circle cx="60" cy="60" r="48" fill="#ffffff" stroke="#ef4444" stroke-width="12"/><line x1="30" y1="60" x2="90" y2="60" stroke="#1e293b" stroke-width="10"/><line x1="28" y1="28" x2="92" y2="92" stroke="#ef4444" stroke-width="11"/></svg>`,
+      no_overtake_cross: `<svg viewBox="0 0 120 120"><circle cx="60" cy="60" r="48" fill="#ffffff" stroke="#ef4444" stroke-width="12"/><rect x="34" y="48" width="18" height="28" rx="3" fill="#1e293b"/><path d="M68 76 V46 Q68 38 58 38" fill="none" stroke="#ef4444" stroke-width="6"/><polygon points="68,36 60,48 76,48" fill="#ef4444"/><line x1="28" y1="28" x2="92" y2="92" stroke="#ef4444" stroke-width="11"/></svg>`,
+      direct_right_moped: `<svg viewBox="0 0 120 120"><circle cx="60" cy="60" r="48" fill="#2563eb" stroke="#ffffff" stroke-width="4"/><path d="M46 86 V54 Q46 42 58 42 H76" fill="none" stroke="#ffffff" stroke-width="8" stroke-linecap="round"/><polygon points="86,42 72,33 72,51" fill="#ffffff"/><text x="60" y="100" fill="#ffffff" font-size="13" font-weight="700" text-anchor="middle">原付</text></svg>`,
+      two_step_moped: `<svg viewBox="0 0 120 120"><circle cx="60" cy="60" r="48" fill="#2563eb" stroke="#ffffff" stroke-width="4"/><path d="M40 84 V40 H78" fill="none" stroke="#ffffff" stroke-width="8" stroke-linejoin="miter"/><polygon points="88,40 74,31 74,49" fill="#ffffff"/><text x="60" y="100" fill="#ffffff" font-size="13" font-weight="700" text-anchor="middle">原付</text></svg>`,
+      straight_only: `<svg viewBox="0 0 120 120"><circle cx="60" cy="60" r="48" fill="#2563eb" stroke="#ffffff" stroke-width="4"/><line x1="60" y1="88" x2="60" y2="36" stroke="#ffffff" stroke-width="9" stroke-linecap="round"/><polygon points="60,24 47,42 73,42" fill="#ffffff"/></svg>`,
+      left_turn_only: `<svg viewBox="0 0 120 120"><circle cx="60" cy="60" r="48" fill="#2563eb" stroke="#ffffff" stroke-width="4"/><path d="M74 86 V54 Q74 44 64 44 H42" fill="none" stroke="#ffffff" stroke-width="9" stroke-linecap="round"/><polygon points="30,44 46,33 46,55" fill="#ffffff"/></svg>`,
+      sound_horn: `<svg viewBox="0 0 120 120"><circle cx="60" cy="60" r="48" fill="#2563eb" stroke="#ffffff" stroke-width="4"/><path d="M34 54 H52 L76 38 V82 L52 66 H34 Z" fill="#ffffff"/><path d="M84 48 Q92 60 84 72" fill="none" stroke="#ffffff" stroke-width="4" stroke-linecap="round"/></svg>`,
+      slippery_road: `<svg viewBox="0 0 120 120"><polygon points="60,10 110,60 60,110 10,60" fill="#facc15" stroke="#1e293b" stroke-width="4"/><rect x="46" y="32" width="28" height="18" rx="3" fill="#1e293b"/><path d="M46 56 Q38 68 54 78 Q66 86 48 94 M74 56 Q62 68 78 78 Q88 86 70 94" fill="none" stroke="#1e293b" stroke-width="4"/></svg>`,
+      bumpy_road: `<svg viewBox="0 0 120 120"><polygon points="60,10 110,60 60,110 10,60" fill="#facc15" stroke="#1e293b" stroke-width="4"/><path d="M26 70 H42 Q50 52 58 70 Q66 52 74 70 H94" fill="none" stroke="#1e293b" stroke-width="7" stroke-linecap="round"/></svg>`,
+      school_zone: `<svg viewBox="0 0 120 120"><polygon points="60,10 110,60 60,110 10,60" fill="#facc15" stroke="#1e293b" stroke-width="4"/><circle cx="48" cy="44" r="6" fill="#1e293b"/><path d="M42 54 H54 L58 80 M46 54 L42 80" stroke="#1e293b" stroke-width="5"/><circle cx="72" cy="48" r="5" fill="#1e293b"/><path d="M67 57 H77 L80 80 M70 57 L67 80" stroke="#1e293b" stroke-width="4"/></svg>`,
+      two_way: `<svg viewBox="0 0 120 120"><polygon points="60,10 110,60 60,110 10,60" fill="#facc15" stroke="#1e293b" stroke-width="4"/><line x1="46" y1="38" x2="46" y2="82" stroke="#1e293b" stroke-width="6"/><polygon points="46,30 38,42 54,42" fill="#1e293b"/><line x1="74" y1="38" x2="74" y2="82" stroke="#1e293b" stroke-width="6"/><polygon points="74,90 66,78 82,78" fill="#1e293b"/></svg>`,
+      cross_road: `<svg viewBox="0 0 120 120"><polygon points="60,10 110,60 60,110 10,60" fill="#facc15" stroke="#1e293b" stroke-width="4"/><line x1="60" y1="32" x2="60" y2="88" stroke="#1e293b" stroke-width="9"/><line x1="32" y1="60" x2="88" y2="60" stroke="#1e293b" stroke-width="9"/></svg>`,
+      animals_warn: `<svg viewBox="0 0 120 120"><polygon points="60,10 110,60 60,110 10,60" fill="#facc15" stroke="#1e293b" stroke-width="4"/><ellipse cx="60" cy="64" rx="18" ry="10" fill="#1e293b"/><circle cx="76" cy="48" r="6" fill="#1e293b"/><path d="M46 70 L42 86 M54 72 L52 86 M68 72 L70 86 M74 70 L78 86 M74 42 L72 32 M78 42 L82 32" stroke="#1e293b" stroke-width="4" stroke-linecap="round"/></svg>`,
+      chevron_zone: `<svg viewBox="0 0 160 90"><rect x="10" y="10" width="140" height="70" fill="#1e293b" stroke="#facc15" stroke-width="4"/><path d="M25 75 L55 15 M55 75 L85 15 M85 75 L115 15 M115 75 L145 15" stroke="#facc15" stroke-width="6"/></svg>`,
+      no_stop_box: `<svg viewBox="0 0 160 90"><rect x="10" y="10" width="140" height="70" fill="#1e293b" stroke="#ffffff" stroke-width="4"/><path d="M20 80 L60 10 M55 80 L95 10 M90 80 L130 10" stroke="#ffffff" stroke-width="5"/></svg>`,
+      combo_line: `<svg viewBox="0 0 160 90"><rect x="10" y="10" width="140" height="70" fill="#334155"/><line x1="15" y1="41" x2="145" y2="41" stroke="#ffffff" stroke-width="4" stroke-dasharray="12,8"/><line x1="15" y1="49" x2="145" y2="49" stroke="#facc15" stroke-width="5"/><text x="35" y="28" fill="#fff" font-size="12" font-weight="700">Lane A</text><text x="35" y="72" fill="#facc15" font-size="12" font-weight="700">Lane B</text></svg>`,
+      police_arms: `<svg viewBox="0 0 160 110"><circle cx="80" cy="24" r="10" fill="#38bdf8"/><line x1="80" y1="34" x2="80" y2="75" stroke="#38bdf8" stroke-width="6"/><line x1="36" y1="44" x2="124" y2="44" stroke="#38bdf8" stroke-width="6" stroke-linecap="round"/><line x1="80" y1="75" x2="66" y2="102" stroke="#38bdf8" stroke-width="5"/><line x1="80" y1="75" x2="94" y2="102" stroke="#38bdf8" stroke-width="5"/><text x="20" y="36" fill="#22c55e" font-size="11" font-weight="700">Parallel: GO</text><text x="80" y="108" fill="#ef4444" font-size="11" font-weight="700" text-anchor="middle">Front/Back: STOP</text></svg>`,
+      right_turn_yield: `<svg viewBox="0 0 160 110"><rect x="62" y="5" width="36" height="100" fill="#334155"/><rect x="10" y="38" width="140" height="34" fill="#334155"/><path d="M86 92 V22" stroke="#22c55e" stroke-width="4"/><polygon points="86,14 80,25 92,25" fill="#22c55e"/><text x="102" y="26" fill="#22c55e" font-size="11" font-weight="700">A</text><path d="M74 20 V52 Q74 58 64 58 H24" fill="none" stroke="#f59e0b" stroke-width="4" stroke-dasharray="5,3"/><polygon points="16,58 27,52 27,64" fill="#f59e0b"/><text x="54" y="26" fill="#f59e0b" font-size="11" font-weight="700">B</text></svg>`,
+      priority_road: `<svg viewBox="0 0 160 110"><rect x="52" y="5" width="56" height="100" fill="#334155"/><rect x="10" y="45" width="140" height="20" fill="#334155"/><text x="80" y="28" fill="#22c55e" font-size="11" font-weight="700" text-anchor="middle">Wide Road (A)</text><text x="28" y="40" fill="#f59e0b" font-size="10" font-weight="700">Narrow (B)</text></svg>`
+    };
+
+    function getFigureSVG(qText) {
+      const t = qText.toLowerCase();
+      if (t.includes("police officer") && (t.includes("arm") || t.includes("lamp") || t.includes("hand signal"))) return SVG_FIGURES.police_arms;
+      if (t.includes("combination line") || (t.includes("lane a") && t.includes("lane b") && t.includes("yellow"))) return SVG_FIGURES.combo_line;
+      if (t.includes("chevron") || t.includes("no entry zone") || (t.includes("striped") && t.includes("no stopping"))) return SVG_FIGURES.chevron_zone;
+      if (t.includes("striped diagonal")) return SVG_FIGURES.no_stop_box;
+      if (t.includes("vehicle b") && t.includes("vehicle a") && t.includes("right turn")) return SVG_FIGURES.right_turn_yield;
+      if (t.includes("narrow") && (t.includes("wide") || t.includes("priority")) && (t.includes("vehicle a") || t.includes("vehicle b"))) return SVG_FIGURES.priority_road;
+      if (t.includes("pedestrian crossing or bicycle crossing") && t.includes("sign")) return SVG_FIGURES.ped_bike_cross;
+      if (t.includes("closed to vehicles") || t.includes("red circular border")) return SVG_FIGURES.closed_vehicles;
+      if (t.includes("no entry") && t.includes("sign")) return SVG_FIGURES.no_entry;
+      if (t.includes("stop") && t.includes("止まれ")) return SVG_FIGURES.stop_sign;
+      if (t.includes("drive slow") || (t.includes("徐行") && t.includes("sign"))) return SVG_FIGURES.slow_down;
+      if (t.includes("no u-turn") && t.includes("sign")) return SVG_FIGURES.no_uturn;
+      if (t.includes("no vehicle crossing") || t.includes("horizontal bar with diagonal ends")) return SVG_FIGURES.no_crossing;
+      if (t.includes("no overtaking") && t.includes("sign")) return SVG_FIGURES.no_overtake_cross;
+      if (t.includes("direct right turn") && t.includes("sign")) return SVG_FIGURES.direct_right_moped;
+      if (t.includes("two-step right turn") && t.includes("sign")) return SVG_FIGURES.two_step_moped;
+      if (t.includes("straight-only") && t.includes("sign")) return SVG_FIGURES.straight_only;
+      if (t.includes("left-turn-only") && t.includes("sign")) return SVG_FIGURES.left_turn_only;
+      if (t.includes("sound horn") && t.includes("sign")) return SVG_FIGURES.sound_horn;
+      if (t.includes("slippery road") && t.includes("sign")) return SVG_FIGURES.slippery_road;
+      if (t.includes("bumpy")) return SVG_FIGURES.bumpy_road;
+      if (t.includes("school zone") || t.includes("children with school bags")) return SVG_FIGURES.school_zone;
+      if (t.includes("two opposing arrows")) return SVG_FIGURES.two_way;
+      if (t.includes("black cross (+)")) return SVG_FIGURES.cross_road;
+      if (t.includes("animals appearing")) return SVG_FIGURES.animals_warn;
+      return null;
+    }
+
+    const _origRenderQuestions = typeof renderQuestions === "function" ? renderQuestions : null;
+    if (_origRenderQuestions) {
+      renderQuestions = function() {
+        _origRenderQuestions();
+        document.querySelectorAll(".q-card").forEach(card => {
+          const textEl = card.querySelector(".q-text");
+          if (!textEl || card.querySelector(".q-figure-box")) return;
+          const svg = getFigureSVG(textEl.textContent);
+          if (svg) {
+            const box = document.createElement("div");
+            box.className = "q-figure-box";
+            box.innerHTML = svg;
+            textEl.parentNode.insertBefore(box, textEl.nextSibling);
+          }
+        });
       };
-      trySwitch();
+    }
+
+    function openVisualGuide() {
+      const items = [
+        ["Stop (止まれ)", SVG_FIGURES.stop_sign],
+        ["Slow Down (徐行)", SVG_FIGURES.slow_down],
+        ["No Entry", SVG_FIGURES.no_entry],
+        ["Closed to Vehicles", SVG_FIGURES.closed_vehicles],
+        ["No U-Turn", SVG_FIGURES.no_uturn],
+        ["No Crossing", SVG_FIGURES.no_crossing],
+        ["No Passing Centerline", SVG_FIGURES.no_overtake_cross],
+        ["Moped Direct Right Turn", SVG_FIGURES.direct_right_moped],
+        ["Moped 2-Step Right Turn", SVG_FIGURES.two_step_moped],
+        ["Straight Only", SVG_FIGURES.straight_only],
+        ["Left Turn Only", SVG_FIGURES.left_turn_only],
+        ["Sound Horn", SVG_FIGURES.sound_horn],
+        ["Pedestrian & Bike Cross", SVG_FIGURES.ped_bike_cross],
+        ["School Zone", SVG_FIGURES.school_zone],
+        ["Slippery Road", SVG_FIGURES.slippery_road],
+        ["Bumpy Road", SVG_FIGURES.bumpy_road],
+        ["Two-Way Traffic", SVG_FIGURES.two_way],
+        ["4-Way Intersection", SVG_FIGURES.cross_road],
+        ["Wildlife Warning", SVG_FIGURES.animals_warn],
+        ["No Entry Zone (Chevron)", SVG_FIGURES.chevron_zone],
+        ["Combination Lane Line", SVG_FIGURES.combo_line],
+        ["Police Hand Signal", SVG_FIGURES.police_arms]
+      ];
+      const grid = document.getElementById("visualGuideContent");
+      grid.innerHTML = items.map(([label, svg]) =>
+        `<div class="guide-item">${svg}<div class="guide-item-title">${label}</div></div>`
+      ).join("");
+      document.getElementById("visualGuideModal").classList.remove("hidden");
+    }
+    function closeVisualGuide() {
+      document.getElementById("visualGuideModal").classList.add("hidden");
     }
   </script>
   <script src="https://translate.google.com/translate_a/element.js?cb=googleTranslateElementInit"></script>
