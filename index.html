@@ -533,6 +533,43 @@
       .header-content { padding: 10px 14px; }
       .timer-clock { font-size: 1.15rem; }
     }
+  
+    .lang-bar {
+      display: flex !important;
+      align-items: center;
+      gap: 6px;
+      flex-wrap: wrap;
+      padding: 8px 16px 10px;
+      max-width: 940px;
+      margin: 0 auto;
+      border-top: 1px solid rgba(51, 65, 85, 0.6);
+    }
+    .lang-label {
+      font-size: 0.75rem;
+      color: var(--text-muted);
+      font-weight: 600;
+      margin-right: 4px;
+    }
+    .lang-pill {
+      padding: 5px 11px;
+      font-size: 0.8rem;
+      font-weight: 700;
+      border-radius: 999px;
+      border: 1px solid var(--card-border);
+      background: #0f172a;
+      color: var(--text-main);
+      cursor: pointer;
+    }
+    .lang-pill:hover, .lang-pill.active-lang {
+      background: var(--primary);
+      color: #0f172a;
+      border-color: var(--primary);
+    }
+    .goog-te-banner-frame.skiptranslate, .goog-te-gadget-icon, #goog-gt-tt, .goog-te-balloon-frame {
+      display: none !important;
+    }
+    body { top: 0px !important; }
+    .skiptranslate { display: none !important; }
   </style>
   <link rel="manifest" href="manifest.json">
   <meta name="theme-color" content="#0f172a">
@@ -561,6 +598,15 @@
     <div class="progress-bar-bg">
       <div id="progressBar" class="progress-bar-fill"></div>
     </div>
+      <div class="lang-bar notranslate">
+      <span class="lang-label">🌐 Language:</span>
+      <button type="button" class="lang-pill active-lang" id="lang-en" onclick="changeAppLang('en')">English</button>
+      <button type="button" class="lang-pill" id="lang-ur" onclick="changeAppLang('ur')">اردو</button>
+      <button type="button" class="lang-pill" id="lang-hi" onclick="changeAppLang('hi')">हिन्दी</button>
+      <button type="button" class="lang-pill" id="lang-ne" onclick="changeAppLang('ne')">नेपाली</button>
+      <button type="button" class="lang-pill" id="lang-ja" onclick="changeAppLang('ja')">日本語</button>
+    </div>
+    <div id="google_translate_element" style="display:none;"></div>
   </header>
 
   <main>
@@ -760,7 +806,7 @@
         {"id": 3, "question": "Overtaking generalized motorbikes (mopeds) is permitted, even where overtaking other vehicles is prohibited.", "correct": false, "explanation": "A vehicle must not overtake generalized motorbikes (mopeds) either where overtaking is prohibited."},
         {"id": 4, "question": "It is important for drivers not to be selfish, but to have a give-and-take spirit, to consider others, and respect pedestrians and/or other drivers.", "correct": true, "explanation": "This is an attitude required for a safe driver."},
         {"id": 5, "question": "When vehicular lanes are designated by a yellow line, vehicles must not cross the line, even when making a left or right turn.", "correct": true, "explanation": "A vehicle must not cross the yellow line unless there is road construction or when giving way to an emergency vehicle."},
-        {"id": 6, "question": "A circular red-bordered sign showing a car and motorcycle ('Closed to Motor Vehicles') designates a road that is closed to regular passenger vehicles, large motorbikes (heavy motorcycles) and ordinary motorbikes (ordinary motorbikes (regular motorcycles)) only.", "correct": false, "explanation": "The road is closed to both automobiles and generalized motorbikes (mopeds)."},
+        {"id": 6, "question": "A circular red-bordered sign showing a car and motorcycle ('Closed to Motor Vehicles') designates a road that is closed to regular passenger vehicles, large motorbikes (heavy motorcycles) and ordinary motorbikes (ordinary motorbikes (ordinary motorbikes (regular motorcycles))) only.", "correct": false, "explanation": "The road is closed to both automobiles and generalized motorbikes (mopeds)."},
         {"id": 7, "question": "Drivers must not attempt to overtake when it will not be possible to re-enter the left-hand lane without obstructing the progress of the vehicle ahead.", "correct": true, "explanation": "Do not overtake unless sufficient clearance exists to re-enter safely."},
         {"id": 8, "question": "When traffic signal A facing your lane at an intersection is green, vehicles proceeding in the direction indicated by the arrow may execute a left turn even if cross-street traffic signal B is red.", "correct": true, "explanation": "Vehicles follow the traffic signal facing their direction of travel, not the cross-street signal."},
         {"id": 9, "question": "'Braking distance' means the distance from the point at which the driver detects danger to the point at which the driver depresses the brake pedal and the brakes start to operate.", "correct": false, "explanation": "That describes 'reaction distance' (free-running distance). Braking distance is from when brakes operate until the vehicle stops."},
@@ -852,7 +898,7 @@
         {"id": 43, "question": "A vehicle that has already executed a right turn at an intersection may continue to proceed even when the signal ahead turns red.", "correct": true, "explanation": "Vehicles that entered and completed their turn inside the intersection may clear it even if the signal turns red."},
         {"id": 44, "question": "When changing to the left or right lane while proceeding in the same direction, a driver is not required to give a signal because that is not executing a left or right turn.", "correct": false, "explanation": "Lane changes require signaling approximately 3 seconds prior to the maneuver."},
         {"id": 45, "question": "In separated lanes where there are traffic signs for traffic directions, vehicles must proceed only in the directions designated by the signs.", "correct": true, "explanation": "Drivers must strictly obey directional lane assignments."},
-        {"id": 46, "question": "A person who obtains only a regular driver's license may not ride a large motorbike (heavy motorcycle) or a ordinary motorbike (ordinary motorbike (regular motorcycle)).", "correct": true, "explanation": "A regular driver's license authorizes driving regular cars, generalized motorbikes (mopeds), and small special equipment only."},
+        {"id": 46, "question": "A person who obtains only a regular driver's license may not ride a large motorbike (heavy motorcycle) or a ordinary motorbike (ordinary motorbike (ordinary motorbike (regular motorcycle))).", "correct": true, "explanation": "A regular driver's license authorizes driving regular cars, generalized motorbikes (mopeds), and small special equipment only."},
         {"id": 47, "question": "If a driver obeys the traffic regulations, he or she might not cause a traffic accident, even if he or she does not consider others' situations.", "correct": false, "explanation": "Mechanical rule compliance without defensive awareness and empathy causes accidents."},
         {"id": 48, "question": "A driver must choose an appropriate vehicle speed according to the traffic or road conditions, climate or visibility, even when proceeding at a speed within the designated speed limit.", "correct": true, "explanation": "Driving at a safe, context-appropriate speed below the limit is required."},
         {"id": 49, "question": "Seatbelts can help a driver be in a suitable driving posture and lessen the driver's fatigue during driving.", "correct": true, "explanation": "Seatbelts stabilize posture, maintain control, and reduce driver fatigue."},
@@ -1055,7 +1101,7 @@
         {"id": 38, "lesson": "Topic: Railway Crossings", "question": "When proceeding through a railway crossing, you should not shift gears and you should stay close to the center and proceed without stopping.", "correct": true, "explanation": "Crossing in low gear without shifting prevents engine stalling on tracks."},
         {"id": 39, "lesson": "Topic: Railway Crossings", "question": "If you have stopped at a railway crossing to check if it is safe and the alarm begins to sound, you should proceed across quickly.", "correct": false, "explanation": "Never enter a railway crossing after the alarm starts sounding or the gate begins to lower."},
         {"id": 40, "lesson": "Topic: Speed Limits & Stopping Distance", "question": "The maximum permitted speed for regular trucks on general purpose roads with no speed limit indicated by signs or pavement markings is 50 kilometers per hour.", "correct": false, "explanation": "Statutory maximum speed on general roads for both regular passenger cars and trucks is 60 km/h."},
-        {"id": 41, "lesson": "Topic: Speed Limits & Stopping Distance", "question": "On general purpose roads with no speed limit indicated by signs or pavement markings the maximum permitted speed for large motorbikes (heavy motorcycles) is 60 kilometers per hour and that for ordinary motorbikes (ordinary motorbikes (regular motorcycles)) is 50 kilometers per hour.", "correct": false, "explanation": "Both large and ordinary motorbikes (ordinary motorbikes (regular motorcycles)) have a statutory general road limit of 60 km/h."},
+        {"id": 41, "lesson": "Topic: Speed Limits & Stopping Distance", "question": "On general purpose roads with no speed limit indicated by signs or pavement markings the maximum permitted speed for large motorbikes (heavy motorcycles) is 60 kilometers per hour and that for ordinary motorbikes (ordinary motorbikes (ordinary motorbikes (regular motorcycles))) is 50 kilometers per hour.", "correct": false, "explanation": "Both large and ordinary motorbikes (ordinary motorbikes (ordinary motorbikes (regular motorcycles))) have a statutory general road limit of 60 km/h."},
         {"id": 42, "lesson": "Topic: Speed Limits & Stopping Distance", "question": "On roads with the 50 km/h sign the maximum permitted speed for generalized motorbikes (mopeds) is 30 kilometers per hour.", "correct": true, "explanation": "Mopeds are legally capped at their statutory limit of 30 km/h under all circumstances."},
         {"id": 43, "lesson": "Topic: Speed Limits & Stopping Distance", "question": "The stopping distance increases if the driver is tired, if the road surface is wet from rain, or if the vehicle is carrying a heavy load.", "correct": true, "explanation": "Fatigue lengthens reaction distance; wet surfaces and heavy loads lengthen braking distance."},
         {"id": 44, "lesson": "Topic: Braking & Slowing Down", "question": "When braking, you should initially press down on the brake pedal as hard as you can.", "correct": false, "explanation": "Depress the brake pedal gently at first, then increase pressure to stop safely without skidding."},
@@ -1093,7 +1139,9 @@
         {"id": 76, "lesson": "Topic: Automatic & Autonomous Vehicles", "question": "Because vehicles with automatic transmissions are less dangerous than those with manual transmissions, drivers can pay less attention to driving as long as they understand the basics of AT operation.", "correct": false, "explanation": "AT vehicles require vigilance against unintended creeping and sudden acceleration hazards."},
         {"id": 77, "lesson": "Topic: Automatic & Autonomous Vehicles", "question": "Putting an automatic transmission vehicle in neutral while traveling downhill is a way to save fuel.", "correct": false, "explanation": "Coasting in neutral downhill eliminates engine braking, overheating foot brakes and creating vapor lock."},
         {"id": 78, "lesson": "Topic: Automatic & Autonomous Vehicles", "question": "Because automatic transmission two-wheeled vehicles do not have a clutch, there is a danger of sudden acceleration if the throttle is turned too quickly.", "correct": true, "explanation": "Abrupt throttle twist on clutchless AT bikes leads to sudden jack-rabbit starts."},
-        {"id": 79, "lesson": "Topic: Automatic & Autonomous Vehicles", "question": "A driver using the automatic operation device may take a nap for a short period of time while driving.", "correct": false, "explanation": "Drivers must remain awake and prepared to take over vehicle control immediately if prompted."}
+        {"id": 79, "lesson": "Topic: Automatic & Autonomous Vehicles", "question": "A driver using the automatic operation device may take a nap for a short period of time while driving.", "correct": false, "explanation": "Drivers must remain awake and prepared to take over vehicle control immediately if prompted."},
+        {"id": 80, "lesson": "Topic: License Categories & Vehicle Eligibility", "question": "A person who holds an ordinary motorbike (regular motorcycle) license is also permitted to ride a generalized motorbike (moped).", "correct": true, "explanation": "An ordinary motorbike (regular motorcycle) license automatically authorizes riding generalized motorbikes (mopeds), specified small motorbikes, and small special equipment."},
+        {"id": 81, "lesson": "Topic: License Categories & Vehicle Eligibility", "question": "A person who holds only a regular motor vehicle (car) license may ride an ordinary motorbike (regular motorcycle) on general roads.", "correct": false, "explanation": "A regular motor vehicle license only covers generalized motorbikes (mopeds) and small special equipment—not ordinary or large motorbikes."}
       ]
     };
 
@@ -1161,7 +1209,7 @@
           {id:59,q:"If the driver notices that the vehicle behind is attempting to overtake the driver's own vehicle, when intending to overtake the vehicle ahead and checking for safety, he or she should give up the attempt to overtake the vehicle ahead.",a:true,e:"Never pull out to overtake if a trailing vehicle has already initiated an overtaking pass on you."},
           {id:60,q:"The yellow diamond warning sign depicting a leaping deer indicates that there is a danger of animals appearing suddenly on the road.",a:true,e:"Warns drivers of wild animals crossing."},
           {id:61,q:"If drivers feel even slightly sleepy while driving at night, they should stop the vehicle in a safe location and take a nap or rest for a short time, resuming driving after they feel refreshed.",a:true,e:"Pull over and nap/rest immediately when drowsy."},
-          {id:62,q:"On roads where there is a 'Closed to Two-Wheeled Vehicles' sign (二輪通行止め), large-size and ordinary motorbikes (ordinary motorbikes (regular motorcycles)) may not proceed, but generalized motorbikes (mopeds) may proceed.",a:false,e:"This sign prohibits ALL two-wheeled motor vehicles, including motorcycles and generalized motorbikes (mopeds)."},
+          {id:62,q:"On roads where there is a 'Closed to Two-Wheeled Vehicles' sign (二輪通行止め), large-size and ordinary motorbikes (ordinary motorbikes (ordinary motorbikes (regular motorcycles))) may not proceed, but generalized motorbikes (mopeds) may proceed.",a:false,e:"This sign prohibits ALL two-wheeled motor vehicles, including motorcycles and generalized motorbikes (mopeds)."},
           {id:63,q:"If unavoidably forced to park on an expressway due to a breakdown, the driver (and any passengers) should leave the vehicle and move to a safe location after completing the necessary measures to prevent danger.",a:true,e:"Never remain inside a stopped car on an expressway; evacuate behind the guardrail."},
           {id:64,q:"Where there is a 'Bus Exclusive' (バス専用) signboard on a traffic signal, only buses may follow the traffic signal indicated by the signboard.",a:true,e:"The signal controls buses exclusively."},
           {id:65,q:"When a vehicle attempts to overtake the vehicle ahead, the vehicle ahead may not notice and begin to change to the right lane. If the driver of the overtaking vehicle senses danger, he or she may sound the horn.",a:true,e:"Sounding the horn is allowed when necessary to prevent an imminent collision."},
@@ -1306,7 +1354,7 @@
           {id:58,q:"Where there is a 'Passage on Track Permitted' sign, only regular motor vehicles are allowed to drive on streetcar tracks.",a:false,e:"All automobiles are permitted to drive on the tracks."},
           {id:59,q:"Parking is prohibited within 3 meters of the entrance to a garage, but the owner of the garage or related persons may park in front of a garage.",a:false,e:"Even the garage owner is barred from parking on the road within 3 m of the entrance."},
           {id:60,q:"Two-wheeled vehicles are often overlooked by the drivers of four-wheeled vehicles, so when riding a two-wheeled vehicle, wear bright colored clothes and a helmet that are highly visible.",a:true,e:"Bright gear increases rider conspicuity."},
-          {id:61,q:"On a road where there is a 'Closed to Light Motorcycles & Mopeds' sign (小二輪通行止め), generalized motorbikes (mopeds) may not proceed but large or ordinary motorbikes (ordinary motorbikes (regular motorcycles)) may proceed regardless of engine displacement.",a:false,e:"Ordinary motorbikes (ordinary motorbikes (regular motorcycles)) up to 125 cc (small-size ordinary motorbikes (ordinary motorbikes (regular motorcycles))) are also barred."},
+          {id:61,q:"On a road where there is a 'Closed to Light Motorcycles & Mopeds' sign (小二輪通行止め), generalized motorbikes (mopeds) may not proceed but large or ordinary motorbikes (ordinary motorbikes (ordinary motorbikes (regular motorcycles))) may proceed regardless of engine displacement.",a:false,e:"Ordinary motorbikes (ordinary motorbikes (ordinary motorbikes (regular motorcycles))) up to 125 cc (small-size ordinary motorbikes (ordinary motorbikes (ordinary motorbikes (regular motorcycles)))) are also barred."},
           {id:62,q:"When overtaking a streetcar on a road where there are rails in the center, vehicles must pass on the right side.",a:false,e:"Pass streetcars on the LEFT side when rails are in the center."},
           {id:63,q:"A driver's license may be renewed within the period of time; starting two months prior to the birthday that is prior to the expiration date of the term of validity, up to the expiration date itself.",a:false,e:"Renewal window is 1 month before to 1 month after the birthday prior to expiration."},
           {id:64,q:"When the left half of a road is 6 meters wide with a solid white centerline, vehicle A may cross to the right to a minimum extent and overtake vehicle B.",a:false,e:"Crossing a solid white centerline to overtake is permitted only when the left half is LESS than 6 meters wide."},
@@ -1471,7 +1519,7 @@
           {id:77,q:"On curves in mountain roads or similar, it is necessary while driving to anticipate that oncoming vehicles may cross the centerline.",a:true,e:"Expect oncoming cars to swing wide on mountain curves."},
           {id:78,q:"If a traffic accident occurs, the driver should move the vehicle to a safe place out of the way and turn off the engine to prevent interference with other traffic so that no follow-on accidents occur.",a:true,e:"Prevent secondary collisions."},
           {id:79,q:"If vehicles are traveling in a group, they must not engage in behavior that presents a danger to others or disturbs them, such as zigzagging or cutting off other vehicles.",a:true,e:"Group reckless driving is strictly prohibited."},
-          {id:80,q:"There is no difference between points to note when riding double on a large motorbike (heavy motorcycle), ordinary motorbike (ordinary motorbike (regular motorcycle)), or when riding single.",a:false,e:"Two-up riding affects balance, braking distance, and cornering."},
+          {id:80,q:"There is no difference between points to note when riding double on a large motorbike (heavy motorcycle), ordinary motorbike (ordinary motorbike (ordinary motorbike (regular motorcycle))), or when riding single.",a:false,e:"Two-up riding affects balance, braking distance, and cornering."},
           {id:81,q:"Operating a two-wheeled vehicle requires the skills of maintaining stability with one's body while driving and not losing stability when stopping, which differ from the skills required for driving four-wheeled vehicles.",a:true,e:"Two-wheeled vehicles rely on rider balance."},
           {id:82,q:"When driving on snow-covered roads, etc., a vehicle may slip or slide even when it is equipped with tire chains or snow tires, so it should maintain a sufficient vehicle distance, reduce its speed, and absolutely avoid sudden braking or swerving.",a:true,e:"Chains/snow tires do not eliminate skidding risks."},
           {id:83,q:"A driver approaching a pedestrian crossing where another vehicle is stopped immediately before it may slow down and proceed if he or she does not see any pedestrians attempting to cross.",a:false,e:"Must come to a COMPLETE STOP before passing a vehicle stopped at a crosswalk."},
@@ -1545,7 +1593,7 @@
           {id:5,q:"When the road surface is dry, drivers of two-wheeled vehicles should apply the rear wheel brakes rather forcefully, but when it is slippery, they should apply the front wheel brakes rather forcefully.",a:false,e:"On DRY pavement apply more front brake; on SLIPPERY pavement apply more rear brake."},
           {id:6,q:"Where there is a side strip marked with a single continuous white line, light vehicles may not proceed.",a:false,e:"Light vehicles (bicycles) MAY proceed on a single-white-line side strip (only double white lines bar bicycles)."},
           {id:7,q:"One may dismount from a two-wheeled vehicle and push it along while walking on a sidewalk or pedestrian crossing even with the engine running.",a:false,e:"A dismounted rider is treated as a pedestrian only when the engine is turned OFF (and not towing or fitted with a sidecar)."},
-          {id:8,q:"Suddenly swerving from the left lane into the right-turn lane is extremely dangerous, so when drivers of large-size or ordinary motorbikes (ordinary motorbikes (regular motorcycles)) change lanes in order to turn right on a wide street, they should move to the right-turn lane gradually and sufficiently in advance of the intersection.",a:true,e:"Merge into the right-turn lane early and gradually."},
+          {id:8,q:"Suddenly swerving from the left lane into the right-turn lane is extremely dangerous, so when drivers of large-size or ordinary motorbikes (ordinary motorbikes (ordinary motorbikes (regular motorcycles))) change lanes in order to turn right on a wide street, they should move to the right-turn lane gradually and sufficiently in advance of the intersection.",a:true,e:"Merge into the right-turn lane early and gradually."},
           {id:9,q:"When planning to drive on an expressway, drivers should pay particular attention to prior inspections to ensure that they are not forced to stop on the expressway due to insufficient fuel or coolant, low engine oil, etc.",a:true,e:"Running out of fuel/coolant/oil on an expressway is a traffic violation and major hazard."},
           {id:10,q:"The 'maximum speed limit' traffic sign is a regulatory sign and the 'no stopping zone' pavement marking is a designation marking.",a:false,e:"The 'No Stopping Zone' marking is a REGULATORY marking, not a designation marking."},
           {id:11,q:"To start the engine of an automatic transmission vehicle, the driver should engage the handbrake, check that the gear shift is in the P position, and depress the brake pedal.",a:true,e:"Proper AT engine starting procedure."},
@@ -1559,7 +1607,7 @@
           {id:19,q:"If a four-wheeled vehicle's engine stalls or won't start inside a railway crossing, intersection, or similar, the driver should move the vehicle by shifting to a low gear and using the starter motor without depressing the clutch pedal as an emergency measure. (This does not apply to automatic transmission vehicles or manual transmission vehicles equipped with a clutch start switch.)",a:true,e:"Standard manual transmission emergency starter-motor evacuation procedure."},
           {id:20,q:"The 'Center Line' (中央線) sign indicates the centerline, which is not necessarily located in the physical center of the road.",a:true,e:"Centerlines can be offset."},
           {id:21,q:"If a traffic accident occurs, regardless of the cause, a driver should first stop the vehicle, assist anyone who is injured, and take appropriate measures to prevent follow-on accidents.",a:true,e:"Mandatory duties at an accident scene."},
-          {id:22,q:"People who have held a ordinary motorbike (ordinary motorbike (regular motorcycle)) license for less than one year must not drive a ordinary motorbike (ordinary motorbike (regular motorcycle)) while carrying a second passenger.",a:true,e:"1 year of license experience is required for tandem riding on general roads (3 years and age 20+ for expressways)."},
+          {id:22,q:"People who have held a ordinary motorbike (ordinary motorbike (ordinary motorbike (regular motorcycle))) license for less than one year must not drive a ordinary motorbike (ordinary motorbike (ordinary motorbike (regular motorcycle))) while carrying a second passenger.",a:true,e:"1 year of license experience is required for tandem riding on general roads (3 years and age 20+ for expressways)."},
           {id:23,q:"To calculate the seating capacity of an automobile, count two children under 12 years of age as one adult.",a:false,e:"THREE children under 12 years of age are counted as TWO adults."},
           {id:24,q:"Drivers cannot drive safely if they do not have a reliable awareness of information about road and traffic conditions. Most information can be obtained through observation, so sight is the most important of all human senses when driving.",a:true,e:"Over 90% of driving information is visual."},
           {id:25,q:"If an emergency vehicle is approaching a location other than near an intersection and a driver yields the road by moving to the left side of the road, it is not absolutely necessary for the driver to come to a stop (except for on one-way streets).",a:true,e:"Away from intersections, moving left to yield suffices without requiring a complete stop."},
@@ -1610,7 +1658,7 @@
           {id:70,q:"On a road where there is a 40 km/h speed limit sign, regular passenger vehicles and large-size trucks must not drive at a speed exceeding 40 km/h.",a:true,e:"All vehicles must obey the posted 40 km/h limit (generalized motorbikes (mopeds) remain capped at 30 km/h)."},
           {id:71,q:"Even if there is danger of a head-on collision, vehicles must not leave the road.",a:false,e:"Do not hesitate to leave the roadway if safe to do so to avoid a head-on collision."},
           {id:72,q:"When stopping or parking on a road when there is neither a sidewalk nor a side strip, vehicles must leave 0.5 meters or more of space on the left side of the vehicle for pedestrians to pass through.",a:false,e:"Where there is no sidewalk or side strip, park flush along the LEFT EDGE of the road (leaving open clearance on the right)."},
-          {id:73,q:"When riding a large-size or ordinary motorbike (ordinary motorbike (regular motorcycle)), drivers should place the arch of their foot on the step, keep the soles of their feet roughly flat, point their toes straight forward, and press their knees against the fuel tank.",a:true,e:"Proper motorcycle riding posture."},
+          {id:73,q:"When riding a large-size or ordinary motorbike (ordinary motorbike (ordinary motorbike (regular motorcycle))), drivers should place the arch of their foot on the step, keep the soles of their feet roughly flat, point their toes straight forward, and press their knees against the fuel tank.",a:true,e:"Proper motorcycle riding posture."},
           {id:74,q:"The 'No Right Turn' sign with a truck auxiliary plate (積2t) prohibits right turns for large-size trucks, specified medium trucks, and special heavy equipment, so other vehicles may turn right.",a:false,e:"The auxiliary plate '積2t' applies to trucks with a maximum loading capacity of 2 tons or more."},
           {id:75,q:"When an emergency vehicle is entering or leaving the main through lane, other vehicles must not obstruct its progress.",a:true,e:"Yield to emergency vehicles merging into or exiting expressways."},
           {id:76,q:"Drinking alcohol causes one's sense of judgment and alertness to diminish and one's ability to drive deteriorates, so people must not drive after drinking alcohol, however little they drink.",a:true,e:"Zero tolerance for drunk driving."},
@@ -2091,5 +2139,44 @@
       });
     }
   </script>
+  <script>
+    function googleTranslateElementInit() {
+      new google.translate.TranslateElement({
+        pageLanguage: "en",
+        includedLanguages: "en,ur,hi,ne,ja",
+        autoDisplay: false
+      }, "google_translate_element");
+    }
+
+    function changeAppLang(langCode) {
+      document.querySelectorAll(".lang-pill").forEach(btn => btn.classList.remove("active-lang"));
+      const activeBtn = document.getElementById("lang-" + langCode);
+      if (activeBtn) activeBtn.classList.add("active-lang");
+
+      if (langCode === "en") {
+        document.cookie = "googtrans=; expires=Thu, 01 Jan 1970 00:00:00 UTC; path=/;";
+        document.cookie = "googtrans=; expires=Thu, 01 Jan 1970 00:00:00 UTC; path=/; domain=" + location.hostname + ";";
+        const combo = document.querySelector(".goog-te-combo");
+        if (combo) {
+          combo.value = "en";
+          combo.dispatchEvent(new Event("change"));
+        }
+        setTimeout(() => location.reload(), 150);
+        return;
+      }
+
+      const trySwitch = () => {
+        const combo = document.querySelector(".goog-te-combo");
+        if (combo) {
+          combo.value = langCode;
+          combo.dispatchEvent(new Event("change"));
+        } else {
+          setTimeout(trySwitch, 250);
+        }
+      };
+      trySwitch();
+    }
+  </script>
+  <script src="https://translate.google.com/translate_a/element.js?cb=googleTranslateElementInit"></script>
 </body>
 </html>

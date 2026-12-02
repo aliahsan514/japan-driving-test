@@ -1,4 +1,4 @@
-const CACHE_NAME = "jp-drive-exam-v2";
+const CACHE_NAME = "jp-drive-exam-v5";
 const ASSETS = [
   "/japan-driving-test/",
   "/japan-driving-test/index.html",
@@ -20,6 +20,7 @@ self.addEventListener("activate", (e) => {
 });
 
 self.addEventListener("fetch", (e) => {
+  if (!e.request.url.startsWith(self.location.origin)) return;
   e.respondWith(
     caches.match(e.request).then((cached) => cached || fetch(e.request)).catch(() => caches.match("/japan-driving-test/index.html"))
   );
