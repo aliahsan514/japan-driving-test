@@ -534,6 +534,12 @@
       .timer-clock { font-size: 1.15rem; }
     }
   </style>
+  <link rel="manifest" href="manifest.json">
+  <meta name="theme-color" content="#0f172a">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="apple-mobile-web-app-title" content="JP Drive Exam">
+  <link rel="apple-touch-icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 512 512'%3E%3Crect width='512' height='512' rx='100' fill='%230f172a'/%3E%3Cpath d='M160 150 L256 360 L352 150 Z' fill='%2322c55e'/%3E%3Cpath d='M256 150 L352 150 L256 360 Z' fill='%23facc15'/%3E%3C/svg%3E">
 </head>
 <body>
 
@@ -2075,6 +2081,13 @@
         if (filter === 'all') card.classList.remove('hidden');
         else if (filter === 'wrong') card.classList.toggle('hidden', res !== 'wrong');
         else if (filter === 'correct') card.classList.toggle('hidden', res !== 'correct');
+      });
+    }
+  </script>
+  <script>
+    if ("serviceWorker" in navigator) {
+      window.addEventListener("load", () => {
+        navigator.serviceWorker.register("./sw.js", { scope: "./" });
       });
     }
   </script>
